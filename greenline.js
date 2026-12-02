@@ -37,7 +37,7 @@ function renderCatalog() {
   catalogCount.textContent = `${visible.length} products`;
   catalogGrid.innerHTML = visible.length ? visible.map((item) => {
     const first = item.variants[0] || {};
-    const image = first.image || item.gallery[0] || "/assets/greenline-logo.png";
+    const image = first.image || item.gallery[0] || "./assets/greenline-logo.png";
     const variantLabel = first.model && first.model !== "—" ? first.model : item.category;
     const specs = item.variants.map((v) => `<tr><th scope="row">${escapeHTML(v.model)}</th><td>${escapeHTML(v.led)}</td><td>${escapeHTML(v.battery)}</td><td>${escapeHTML(v.panel)}</td><td>${escapeHTML(v.size)}</td><td>${escapeHTML(v.carton)}${v.carton_qty !== "—" ? ` · ${escapeHTML(v.carton_qty)}` : ""}</td></tr>`).join("");
     const notes = item.variants.map((v) => v.notes).filter((note) => note && note !== "—").filter((note, index, list) => list.indexOf(note) === index);
@@ -59,7 +59,7 @@ if (catalogGrid && categoryList) {
     renderCatalog();
   });
   catalogSearch?.addEventListener("input", renderCatalog);
-  fetch("/catalog.json").then((response) => {
+  fetch("./catalog.json").then((response) => {
     if (!response.ok) throw new Error("Product catalogue unavailable");
     return response.json();
   }).then((products) => {
