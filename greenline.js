@@ -118,7 +118,7 @@ function renderProductDetail(productIndex, variantIndex = 0, mediaIndex = 0) {
   }).join("");
   const mediaButtons = media.map((image, index) => `<button class="detail-media-option${index === currentMediaIndex ? " is-selected" : ""}" type="button" data-media-index="${index}"${image.variantIndex !== undefined ? ` data-media-variant="${image.variantIndex}"` : ""} aria-label="Show ${escapeHTML(image.label)}" aria-pressed="${index === currentMediaIndex}"><img src="${escapeHTML(image.src)}" alt="" loading="lazy"><span>${escapeHTML(image.label)}</span></button>`).join("");
   const specs = specRows.map(([label, value]) => `<div class="detail-spec"><dt>${escapeHTML(label)}</dt><dd>${escapeHTML(value)}</dd></div>`).join("");
-  const variantControls = hasVariantOptions ? `<section class="detail-options" aria-labelledby="variantHeading"><div class="detail-section-heading"><h3 id="variantHeading">Choose a size or model</h3><span>${variants.length} ${variants.length === 1 ? "option" : "options"}</span></div><div class="variant-grid" role="group" aria-label="Available product options">${options}</div></section>` : "";
+  const variantControls = hasVariantOptions ? `<section class="detail-options" aria-labelledby="variantHeading"><div class="detail-section-heading"><h3 id="variantHeading">Choose a size or model</h3><span>${variants.length} ${variants.length === 1 ? "option" : "options"}</span><div class="variant-slider-controls"><button type="button" data-variant-scroll="prev" aria-label="Scroll options left">‹</button><button type="button" data-variant-scroll="next" aria-label="Scroll options right">›</button></div></div><div class="variant-grid" role="group" aria-label="Available product options">${options}</div></section>` : "";
   const inquiryText = encodeURIComponent(`Hello GREENLINE, I’d like details about ${item.name}${selected.model && selected.model !== "—" ? `, ${selected.model}` : ""}${selected.option_label && !selected.model ? `, ${selected.option_label}` : ""}${selected.size && selected.size !== "—" ? `, size ${selected.size}` : ""}. Please share pricing, specifications, and availability.`);
   productDialogContent.innerHTML = `<div class="product-detail">
     <div class="detail-header"><div><p class="product-category">${escapeHTML(item.category)}</p><h2 id="productDialogTitle">${escapeHTML(item.name)}</h2></div><button class="detail-close" type="button" data-dialog-close aria-label="Close product details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
@@ -180,6 +180,13 @@ if (catalogGrid && categoryList) {
     if (button) openProductDetail(Number(button.dataset.productIndex));
   });
   productDialogContent?.addEventListener("click", (event) => {
+    const sliderControl = event.target.closest("[data-variant-scroll]");
+    if (sliderControl) {
+      const slider = productDialogContent.querySelector(".variant-grid");
+      const direction = sliderControl.dataset.variantScroll === "next" ? 1 : -1;
+      slider?.scrollBy({ left: direction * slider.clientWidth * 0.82, behavior: "smooth" });
+      return;
+    }
     const close = event.target.closest("[data-dialog-close]");
     if (close) {
       productDialog.close();
@@ -189,10 +196,16 @@ if (catalogGrid && categoryList) {
     if (variant) {
       const index = Number(variant.dataset.variantIndex);
       const scrollTop = productDialog.scrollTop;
+      const slider = productDialogContent.querySelector(".variant-grid");
+      const scrollLeft = slider?.scrollLeft || 0;
       renderProductDetail(activeProductIndex, index);
       productDialogContent.querySelector(`[data-variant-index="${index}"]`)?.focus({ preventScroll: true });
       productDialog.scrollTop = scrollTop;
-      requestAnimationFrame(() => { productDialog.scrollTop = scrollTop; });
+      requestAnimationFrame(() => {
+        productDialog.scrollTop = scrollTop;
+        const updatedSlider = productDialogContent.querySelector(".variant-grid");
+        if (updatedSlider) updatedSlider.scrollLeft = scrollLeft;
+      });
       return;
     }
     const media = event.target.closest("[data-media-index]");
