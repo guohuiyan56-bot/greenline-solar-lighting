@@ -198,13 +198,17 @@ if (catalogGrid && categoryList) {
       const scrollTop = productDialog.scrollTop;
       const slider = productDialogContent.querySelector(".variant-grid");
       const scrollLeft = slider?.scrollLeft || 0;
+      const optionsScrollTop = slider?.scrollTop || 0;
       renderProductDetail(activeProductIndex, index);
       productDialogContent.querySelector(`[data-variant-index="${index}"]`)?.focus({ preventScroll: true });
       productDialog.scrollTop = scrollTop;
       requestAnimationFrame(() => {
         productDialog.scrollTop = scrollTop;
         const updatedSlider = productDialogContent.querySelector(".variant-grid");
-        if (updatedSlider) updatedSlider.scrollLeft = scrollLeft;
+        if (updatedSlider) {
+          updatedSlider.scrollLeft = scrollLeft;
+          updatedSlider.scrollTop = optionsScrollTop;
+        }
       });
       return;
     }
