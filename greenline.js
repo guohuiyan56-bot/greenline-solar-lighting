@@ -73,6 +73,67 @@ function detailVariantLabel(variant, index, variants) {
   return differentiator ? `${label} · ${differentiator}` : `${label} · Option ${index + 1}`;
 }
 
+function variantSpecRows(item, selected) {
+  const isEnergyStorage = item.category === "Energy Storage";
+  return [
+    ["Model / power", selected.model],
+    ["Product size", selected.size],
+    [isEnergyStorage ? "Energy capacity" : "LEDs / light source", isEnergyStorage ? selected.energy_capacity : selected.led],
+    ["Battery", selected.battery],
+    ["Solar panel", selected.panel],
+    ["Carton size", selected.carton],
+    ["Carton quantity", selected.carton_qty],
+    ...(selected.specifications || []).map(({ label, value }) => [label, value])
+  ].filter(([, value]) => value && value !== "—");
+}
+
+function productInquiryHref(item, selected) {
+  const text = encodeURIComponent(`Hello GREENLINE, I’d like details about ${item.name}${selected.model && selected.model !== "—" ? `, ${selected.model}` : ""}${selected.option_label && !selected.model ? `, ${selected.option_label}` : ""}${selected.size && selected.size !== "—" ? `, size ${selected.size}` : ""}. Please share pricing, specifications, and availability.`);
+  return `https://wa.me/8618924054044?text=${text}`;
+}
+
+function updateProductVariant(index) {
+  const item = allProducts[activeProductIndex];
+  if (!item) return;
+  const variants = item.variants?.length ? item.variants : [{}];
+  const selected = variants[index] || variants[0];
+  const label = detailVariantLabel(selected, index, variants);
+  const image = selected.image || item.gallery?.[0] || item.image || "/assets/greenline-logo.png";
+  productDialogContent.querySelectorAll("[data-variant-index]").forEach((button) => {
+    const active = Number(button.dataset.variantIndex) === index;
+    button.classList.toggle("is-selected", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  const hero = productDialogContent.querySelector(".detail-hero");
+  hero.src = image;
+  hero.alt = `${item.name} — ${variantLabel(selected, index)} · Option: ${label}`;
+  hero.classList.remove("is-scene");
+  const selectedLabel = productDialogContent.querySelector(".detail-selected-option strong");
+  if (selectedLabel) selectedLabel.textContent = label;
+  const firstMedia = productDialogContent.querySelector('[data-media-index="0"]');
+  if (firstMedia) {
+    firstMedia.querySelector("img").src = image;
+    firstMedia.dataset.mediaVariant = String(index);
+    firstMedia.dataset.mediaScene = "false";
+    firstMedia.setAttribute("aria-label", `Show Option: ${label}`);
+  }
+  productDialogContent.querySelectorAll("[data-media-index]").forEach((button) => {
+    const active = button === firstMedia;
+    button.classList.toggle("is-selected", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  const isEnergyStorage = item.category === "Energy Storage";
+  const rows = variantSpecRows(item, selected);
+  productDialogContent.querySelector(".detail-spec-list").innerHTML = rows.length
+    ? rows.map(([key, value]) => `<div class="detail-spec"><dt>${escapeHTML(key)}</dt><dd>${escapeHTML(value)}</dd></div>`).join("")
+    : `<div class="detail-spec"><dt>Specifications</dt><dd>${isEnergyStorage ? "Refer to the source catalogue image for full specifications" : "Not listed in catalogue"}</dd></div>`;
+  const notes = productDialogContent.querySelector(".detail-notes");
+  notes.textContent = selected.notes && selected.notes !== "—" ? selected.notes : "";
+  notes.hidden = !notes.textContent;
+  productDialogContent.querySelector(".detail-source").textContent = `${item.source_label || "GREENLINE product catalogue"} · ${selected.source_page || ""}`;
+  productDialogContent.querySelector(".detail-enquiry").href = productInquiryHref(item, selected);
+}
+
 function renderProductDetail(productIndex, variantIndex = 0, mediaIndex = 0) {
   const item = allProducts[productIndex];
   if (!item || !productDialogContent) return;
@@ -98,16 +159,7 @@ function renderProductDetail(productIndex, variantIndex = 0, mediaIndex = 0) {
   const currentMediaIndex = Math.max(0, Math.min(mediaIndex, media.length - 1));
   const currentMedia = media[currentMediaIndex];
   const isEnergyStorage = item.category === "Energy Storage";
-  const specRows = [
-    ["Model / power", selected.model],
-    ["Product size", selected.size],
-    [isEnergyStorage ? "Energy capacity" : "LEDs / light source", isEnergyStorage ? selected.energy_capacity : selected.led],
-    ["Battery", selected.battery],
-    ["Solar panel", selected.panel],
-    ["Carton size", selected.carton],
-    ["Carton quantity", selected.carton_qty],
-    ...(selected.specifications || []).map(({ label, value }) => [label, value])
-  ].filter(([, value]) => value && value !== "—");
+  const specRows = variantSpecRows(item, selected);
   const hasVariantOptions = variants.length > 1 || variants.some((variant) => variant.option_label || (variant.model && variant.model !== "—") || (variant.size && variant.size !== "—"));
   const variantImages = variants.map((variant) => variant.image || item.gallery?.[0] || item.image || "");
   const options = variants.map((variant, index) => {
@@ -116,16 +168,15 @@ function renderProductDetail(productIndex, variantIndex = 0, mediaIndex = 0) {
     const variantVisual = variantImages[index] ? `<img src="${escapeHTML(variantImages[index])}" alt="" loading="lazy">` : "";
     return `<button class="variant-card${index === variantIndex ? " is-selected" : ""}" type="button" data-variant-index="${index}" aria-pressed="${index === variantIndex}">${variantVisual}<span class="variant-card-copy"><strong>${escapeHTML(variantTitle)}</strong><small>${escapeHTML(variantDetails)}</small></span><span class="variant-card-check" aria-hidden="true">✓</span></button>`;
   }).join("");
-  const mediaButtons = media.map((image, index) => `<button class="detail-media-option${index === currentMediaIndex ? " is-selected" : ""}" type="button" data-media-index="${index}"${image.variantIndex !== undefined ? ` data-media-variant="${image.variantIndex}"` : ""} aria-label="Show ${escapeHTML(image.label)}" aria-pressed="${index === currentMediaIndex}"><img src="${escapeHTML(image.src)}" alt="" loading="lazy"><span>${escapeHTML(image.label)}</span></button>`).join("");
+  const mediaButtons = media.map((image, index) => `<button class="detail-media-option${index === currentMediaIndex ? " is-selected" : ""}" type="button" data-media-index="${index}"${image.variantIndex !== undefined ? ` data-media-variant="${image.variantIndex}"` : ""} data-media-scene="${Boolean(image.scene)}" aria-label="Show ${escapeHTML(image.label)}" aria-pressed="${index === currentMediaIndex}"><img src="${escapeHTML(image.src)}" alt="" loading="lazy"><span>${escapeHTML(image.label)}</span></button>`).join("");
   const specs = specRows.map(([label, value]) => `<div class="detail-spec"><dt>${escapeHTML(label)}</dt><dd>${escapeHTML(value)}</dd></div>`).join("");
   const variantControls = hasVariantOptions ? `<section class="detail-options" aria-labelledby="variantHeading"><div class="detail-section-heading"><h3 id="variantHeading">Choose a size or model</h3><span>${variants.length} ${variants.length === 1 ? "option" : "options"}</span></div><div class="variant-grid" role="group" aria-label="Available product options">${options}</div></section>` : "";
-  const inquiryText = encodeURIComponent(`Hello GREENLINE, I’d like details about ${item.name}${selected.model && selected.model !== "—" ? `, ${selected.model}` : ""}${selected.option_label && !selected.model ? `, ${selected.option_label}` : ""}${selected.size && selected.size !== "—" ? `, size ${selected.size}` : ""}. Please share pricing, specifications, and availability.`);
   productDialogContent.innerHTML = `<div class="product-detail">
     <div class="detail-header"><div><p class="product-category">${escapeHTML(item.category)}</p><h2 id="productDialogTitle">${escapeHTML(item.name)}</h2></div><button class="detail-close" type="button" data-dialog-close aria-label="Close product details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
     <div class="detail-layout"><div class="detail-visual"><div class="detail-image-stage"><img class="detail-hero${currentMedia.scene ? " is-scene" : ""}" src="${escapeHTML(currentMedia.src)}" alt="${escapeHTML(item.name)} — ${escapeHTML(variantLabel(selected, variantIndex))} · ${escapeHTML(currentMedia.label)}"></div>${hasVariantOptions ? `<p class="detail-selected-option"><span>Selected option</span><strong>${escapeHTML(detailVariantLabel(selected, variantIndex, variants))}</strong></p>` : ""}<div class="detail-media-carousel"><button class="detail-media-scroll" type="button" data-media-scroll="prev" aria-label="Previous product images">‹</button><div class="detail-media-options" aria-label="Product and application images">${mediaButtons}</div><button class="detail-media-scroll" type="button" data-media-scroll="next" aria-label="Next product images">›</button></div>${scenes.length ? `<p class="detail-image-note">Application images are illustrative scene references.</p>` : ""}</div>
       <div class="detail-information">${variantControls}
       <section class="detail-specifications" aria-labelledby="specHeading"><h3 id="specHeading">Specifications</h3><dl class="detail-spec-list">${specs || `<div class="detail-spec"><dt>Specifications</dt><dd>${isEnergyStorage ? "Refer to the source catalogue image for full specifications" : "Not listed in catalogue"}</dd></div>`}</dl></section>
-      ${selected.notes && selected.notes !== "—" ? `<p class="detail-notes">${escapeHTML(selected.notes)}</p>` : ""}<p class="detail-source">${escapeHTML(item.source_label || "GREENLINE product catalogue")} · ${escapeHTML(selected.source_page || "")}</p></div></div><div class="detail-purchase-bar"><div><strong>Need pricing or bulk order details?</strong><span>Contact GREENLINE with your selected option.</span></div><a class="button button-primary detail-enquiry" href="https://wa.me/8618924054044?text=${inquiryText}" target="_blank" rel="noopener noreferrer">Request a quote <span aria-hidden="true">→</span></a></div></div>`;
+      <p class="detail-notes"${selected.notes && selected.notes !== "—" ? "" : " hidden"}>${escapeHTML(selected.notes && selected.notes !== "—" ? selected.notes : "")}</p><p class="detail-source">${escapeHTML(item.source_label || "GREENLINE product catalogue")} · ${escapeHTML(selected.source_page || "")}</p></div></div><div class="detail-purchase-bar"><div><strong>Need pricing or bulk order details?</strong><span>Contact GREENLINE with your selected option.</span></div><a class="button button-primary detail-enquiry" href="${productInquiryHref(item, selected)}" target="_blank" rel="noopener noreferrer">Request a quote <span aria-hidden="true">→</span></a></div></div>`;
 }
 
 function openProductDetail(index) {
@@ -194,22 +245,7 @@ if (catalogGrid && categoryList) {
     }
     const variant = event.target.closest("[data-variant-index]");
     if (variant) {
-      const index = Number(variant.dataset.variantIndex);
-      const scrollTop = productDialog.scrollTop;
-      const slider = productDialogContent.querySelector(".variant-grid");
-      const scrollLeft = slider?.scrollLeft || 0;
-      const optionsScrollTop = slider?.scrollTop || 0;
-      renderProductDetail(activeProductIndex, index);
-      productDialogContent.querySelector(`[data-variant-index="${index}"]`)?.focus({ preventScroll: true });
-      productDialog.scrollTop = scrollTop;
-      requestAnimationFrame(() => {
-        productDialog.scrollTop = scrollTop;
-        const updatedSlider = productDialogContent.querySelector(".variant-grid");
-        if (updatedSlider) {
-          updatedSlider.scrollLeft = scrollLeft;
-          updatedSlider.scrollTop = optionsScrollTop;
-        }
-      });
+      updateProductVariant(Number(variant.dataset.variantIndex));
       return;
     }
     const media = event.target.closest("[data-media-index]");
@@ -217,16 +253,20 @@ if (catalogGrid && categoryList) {
       const index = Number(media.dataset.mediaIndex);
       const currentVariant = productDialogContent.querySelector("[data-variant-index][aria-pressed=true]");
       const variantIndex = Number(media.dataset.mediaVariant ?? currentVariant?.dataset.variantIndex ?? 0);
-      const scrollTop = productDialog.scrollTop;
-      const slider = productDialogContent.querySelector(".detail-media-options");
-      const scrollLeft = slider?.scrollLeft || 0;
-      renderProductDetail(activeProductIndex, variantIndex, index);
-      productDialogContent.querySelector(`[data-media-index="${index}"]`)?.focus({ preventScroll: true });
-      productDialog.scrollTop = scrollTop;
-      requestAnimationFrame(() => {
-        productDialog.scrollTop = scrollTop;
-        const updatedSlider = productDialogContent.querySelector(".detail-media-options");
-        if (updatedSlider) updatedSlider.scrollLeft = scrollLeft;
+      if (media.dataset.mediaVariant !== undefined && variantIndex !== Number(currentVariant?.dataset.variantIndex ?? 0)) {
+        updateProductVariant(variantIndex);
+      }
+      const item = allProducts[activeProductIndex];
+      const selected = item.variants?.[variantIndex] || {};
+      const image = media.querySelector("img");
+      const hero = productDialogContent.querySelector(".detail-hero");
+      hero.src = image.src;
+      hero.alt = `${item.name} — ${variantLabel(selected, variantIndex)} · ${media.getAttribute("aria-label").replace(/^Show /, "")}`;
+      hero.classList.toggle("is-scene", media.dataset.mediaScene === "true");
+      productDialogContent.querySelectorAll("[data-media-index]").forEach((button) => {
+        const active = button === media;
+        button.classList.toggle("is-selected", active);
+        button.setAttribute("aria-pressed", String(active));
       });
     }
   });
