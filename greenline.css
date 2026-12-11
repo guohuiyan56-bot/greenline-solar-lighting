@@ -154,8 +154,11 @@ body::before{display:none!important}
 .detail-hero{width:100%;height:clamp(270px,34vw,430px);object-fit:contain;background:#fff}
 .detail-hero.is-scene{object-fit:cover}
 .detail-selected-option{display:flex;justify-content:space-between;gap:12px;margin:10px 0 0;color:#68766b;font-size:12px}.detail-selected-option strong{color:#244b34;text-align:right}
-.detail-media-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px;margin-top:10px}
-.detail-media-option{min-width:0;padding:5px;border:1px solid #dce5dc;background:#fff;color:#3d5945;text-align:left;cursor:pointer;transition:border-color .18s,background .18s}
+.detail-media-carousel{display:flex;align-items:center;gap:8px;margin-top:10px}
+.detail-media-scroll{display:grid;width:32px;height:32px;flex:0 0 32px;place-items:center;padding:0;border:1px solid #d5e1d7;border-radius:50%;background:#fff;color:#1d4933;font-size:22px;line-height:1;cursor:pointer}
+.detail-media-scroll:hover{border-color:#28784f;background:#f0f7f1}
+.detail-media-options{display:flex;min-width:0;flex:1;gap:8px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 8px;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-color:#a8bcae #edf3ee;scrollbar-width:thin}
+.detail-media-option{flex:0 0 clamp(88px,10vw,128px);min-width:0;padding:5px;border:1px solid #dce5dc;background:#fff;color:#3d5945;text-align:left;cursor:pointer;scroll-snap-align:start;transition:border-color .18s,background .18s}
 .detail-media-option.is-selected{border-color:var(--green);background:#edf5ee}
 .detail-media-option img{width:100%;aspect-ratio:1.45;object-fit:cover;background:#f3f6f3}
 .detail-media-option:first-child img{object-fit:contain}
@@ -165,15 +168,12 @@ body::before{display:none!important}
 .detail-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
 .detail-section-heading h3,.detail-specifications h3{margin:0;color:#283c2d;font-size:16px;font-weight:650}
 .detail-section-heading>span{color:#627264;font-size:12px}
-.variant-slider-controls{display:flex;gap:6px;margin-left:8px}
-.variant-slider-controls button{display:grid;width:30px;height:30px;place-items:center;padding:0;border:1px solid #d5e1d7;border-radius:50%;background:#fff;color:#1d4933;font-size:22px;line-height:1;cursor:pointer}
-.variant-slider-controls button:hover{border-color:#28784f;background:#f0f7f1}
-.variant-grid{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;padding:3px 2px 9px;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-color:#a8bcae #edf3ee;scrollbar-width:thin}
-.variant-card{position:relative;display:flex;flex:0 0 clamp(138px,14vw,168px);min-width:0;min-height:148px;flex-direction:column;align-items:stretch;gap:7px;padding:8px;border:1px solid #d9e2d9;border-radius:5px;background:#fff;color:#26382b;text-align:left;cursor:pointer;scroll-snap-align:start;transition:border-color .18s,background .18s,box-shadow .18s}
+.variant-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:min(38vh,320px);overflow:auto;padding:2px}
+.variant-card{position:relative;display:flex;min-width:0;min-height:72px;align-items:center;gap:10px;padding:8px;border:1px solid #d9e2d9;border-radius:4px;background:#fff;color:#26382b;text-align:left;cursor:pointer;transition:border-color .18s,background .18s,box-shadow .18s}
 .variant-card:hover{border-color:#8ead95;background:#f7faf7}
 .variant-card.is-selected{border-color:#28784f;background:#f0f7f1;box-shadow:inset 0 0 0 1px #28784f}
 .variant-card:focus-visible{outline:3px solid #76a985;outline-offset:2px}
-.variant-card>img{width:100%;height:86px;flex:0 0 86px;object-fit:contain;background:#fff}
+.variant-card>img{width:52px;height:52px;flex:0 0 52px;object-fit:contain;background:#fff}
 .variant-card-copy{display:grid;min-width:0;gap:4px;padding-right:14px}
 .variant-card-copy strong{overflow:hidden;color:#26382b;font-size:12px;line-height:1.35;text-overflow:ellipsis}
 .variant-card-copy small{overflow:hidden;color:#667569;font-size:11px;line-height:1.3;text-overflow:ellipsis;white-space:nowrap}
@@ -196,8 +196,8 @@ body::before{display:none!important}
 .detail-enquiry{display:inline-flex;min-width:210px;min-height:46px;align-items:center;justify-content:center;gap:12px;margin:0;padding:10px 18px;font-size:14px}
 @keyframes detail-dialog-in{from{opacity:0;transform:translateY(8px) scale(.992)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes detail-backdrop-in{from{opacity:0}to{opacity:1}}
-@media(max-width:760px){.product-dialog{width:calc(100% - 18px);max-height:calc(100dvh - 18px);border-radius:12px}.product-dialog-content{padding:19px}.detail-header{padding-bottom:15px}.detail-layout{grid-template-columns:1fr;gap:22px;padding-top:18px}.detail-hero{height:clamp(220px,65vw,340px)}.detail-information{gap:18px}.variant-grid{max-height:none}.variant-card{flex-basis:clamp(138px,42vw,165px);min-height:140px}.detail-purchase-bar{bottom:-19px;gap:10px;margin:16px -19px -19px;padding:12px 14px}.detail-purchase-bar>div strong{font-size:12px}.detail-purchase-bar>div span{font-size:10px}.detail-enquiry{min-width:0;min-height:44px;padding:9px 13px;font-size:12px;white-space:nowrap}}
-@media(max-width:390px){.variant-card{min-height:132px}.variant-card>img{height:74px;flex-basis:74px}.detail-spec{padding:8px}.detail-spec dd{font-size:12px}.detail-purchase-bar>div{max-width:48%}.detail-enquiry{gap:6px;padding:8px 10px;font-size:11px}}
+@media(max-width:760px){.product-dialog{width:calc(100% - 18px);max-height:calc(100dvh - 18px);border-radius:12px}.product-dialog-content{padding:19px}.detail-header{padding-bottom:15px}.detail-layout{grid-template-columns:1fr;gap:22px;padding-top:18px}.detail-hero{height:clamp(220px,65vw,340px)}.detail-information{gap:18px}.variant-grid{max-height:34vh}.detail-media-option{flex-basis:min(22vw,112px)}.detail-purchase-bar{bottom:-19px;gap:10px;margin:16px -19px -19px;padding:12px 14px}.detail-purchase-bar>div strong{font-size:12px}.detail-purchase-bar>div span{font-size:10px}.detail-enquiry{min-width:0;min-height:44px;padding:9px 13px;font-size:12px;white-space:nowrap}}
+@media(max-width:390px){.variant-grid{grid-template-columns:1fr}.variant-card{min-height:64px}.variant-card>img{width:46px;height:46px;flex-basis:46px}.detail-spec{padding:8px}.detail-spec dd{font-size:12px}.detail-purchase-bar>div{max-width:48%}.detail-enquiry{gap:6px;padding:8px 10px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.product-dialog[open],.product-dialog::backdrop{animation:none}.detail-media-option,.variant-card,.catalog-load-more,.detail-close,.product-open-label::after{transition:none}}
 
 /* Dusk-road hero based on the supplied GREENLINE imagery and loop. */

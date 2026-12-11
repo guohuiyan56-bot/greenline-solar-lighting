@@ -118,11 +118,11 @@ function renderProductDetail(productIndex, variantIndex = 0, mediaIndex = 0) {
   }).join("");
   const mediaButtons = media.map((image, index) => `<button class="detail-media-option${index === currentMediaIndex ? " is-selected" : ""}" type="button" data-media-index="${index}"${image.variantIndex !== undefined ? ` data-media-variant="${image.variantIndex}"` : ""} aria-label="Show ${escapeHTML(image.label)}" aria-pressed="${index === currentMediaIndex}"><img src="${escapeHTML(image.src)}" alt="" loading="lazy"><span>${escapeHTML(image.label)}</span></button>`).join("");
   const specs = specRows.map(([label, value]) => `<div class="detail-spec"><dt>${escapeHTML(label)}</dt><dd>${escapeHTML(value)}</dd></div>`).join("");
-  const variantControls = hasVariantOptions ? `<section class="detail-options" aria-labelledby="variantHeading"><div class="detail-section-heading"><h3 id="variantHeading">Choose a size or model</h3><span>${variants.length} ${variants.length === 1 ? "option" : "options"}</span><div class="variant-slider-controls"><button type="button" data-variant-scroll="prev" aria-label="Scroll options left">‹</button><button type="button" data-variant-scroll="next" aria-label="Scroll options right">›</button></div></div><div class="variant-grid" role="group" aria-label="Available product options">${options}</div></section>` : "";
+  const variantControls = hasVariantOptions ? `<section class="detail-options" aria-labelledby="variantHeading"><div class="detail-section-heading"><h3 id="variantHeading">Choose a size or model</h3><span>${variants.length} ${variants.length === 1 ? "option" : "options"}</span></div><div class="variant-grid" role="group" aria-label="Available product options">${options}</div></section>` : "";
   const inquiryText = encodeURIComponent(`Hello GREENLINE, I’d like details about ${item.name}${selected.model && selected.model !== "—" ? `, ${selected.model}` : ""}${selected.option_label && !selected.model ? `, ${selected.option_label}` : ""}${selected.size && selected.size !== "—" ? `, size ${selected.size}` : ""}. Please share pricing, specifications, and availability.`);
   productDialogContent.innerHTML = `<div class="product-detail">
     <div class="detail-header"><div><p class="product-category">${escapeHTML(item.category)}</p><h2 id="productDialogTitle">${escapeHTML(item.name)}</h2></div><button class="detail-close" type="button" data-dialog-close aria-label="Close product details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
-    <div class="detail-layout"><div class="detail-visual"><div class="detail-image-stage"><img class="detail-hero${currentMedia.scene ? " is-scene" : ""}" src="${escapeHTML(currentMedia.src)}" alt="${escapeHTML(item.name)} — ${escapeHTML(variantLabel(selected, variantIndex))} · ${escapeHTML(currentMedia.label)}"></div>${hasVariantOptions ? `<p class="detail-selected-option"><span>Selected option</span><strong>${escapeHTML(detailVariantLabel(selected, variantIndex, variants))}</strong></p>` : ""}<div class="detail-media-options" aria-label="Product and application images">${mediaButtons}</div>${scenes.length ? `<p class="detail-image-note">Application images are illustrative scene references.</p>` : ""}</div>
+    <div class="detail-layout"><div class="detail-visual"><div class="detail-image-stage"><img class="detail-hero${currentMedia.scene ? " is-scene" : ""}" src="${escapeHTML(currentMedia.src)}" alt="${escapeHTML(item.name)} — ${escapeHTML(variantLabel(selected, variantIndex))} · ${escapeHTML(currentMedia.label)}"></div>${hasVariantOptions ? `<p class="detail-selected-option"><span>Selected option</span><strong>${escapeHTML(detailVariantLabel(selected, variantIndex, variants))}</strong></p>` : ""}<div class="detail-media-carousel"><button class="detail-media-scroll" type="button" data-media-scroll="prev" aria-label="Previous product images">‹</button><div class="detail-media-options" aria-label="Product and application images">${mediaButtons}</div><button class="detail-media-scroll" type="button" data-media-scroll="next" aria-label="Next product images">›</button></div>${scenes.length ? `<p class="detail-image-note">Application images are illustrative scene references.</p>` : ""}</div>
       <div class="detail-information">${variantControls}
       <section class="detail-specifications" aria-labelledby="specHeading"><h3 id="specHeading">Specifications</h3><dl class="detail-spec-list">${specs || `<div class="detail-spec"><dt>Specifications</dt><dd>${isEnergyStorage ? "Refer to the source catalogue image for full specifications" : "Not listed in catalogue"}</dd></div>`}</dl></section>
       ${selected.notes && selected.notes !== "—" ? `<p class="detail-notes">${escapeHTML(selected.notes)}</p>` : ""}<p class="detail-source">${escapeHTML(item.source_label || "GREENLINE product catalogue")} · ${escapeHTML(selected.source_page || "")}</p></div></div><div class="detail-purchase-bar"><div><strong>Need pricing or bulk order details?</strong><span>Contact GREENLINE with your selected option.</span></div><a class="button button-primary detail-enquiry" href="https://wa.me/8618924054044?text=${inquiryText}" target="_blank" rel="noopener noreferrer">Request a quote <span aria-hidden="true">→</span></a></div></div>`;
@@ -180,10 +180,10 @@ if (catalogGrid && categoryList) {
     if (button) openProductDetail(Number(button.dataset.productIndex));
   });
   productDialogContent?.addEventListener("click", (event) => {
-    const sliderControl = event.target.closest("[data-variant-scroll]");
+    const sliderControl = event.target.closest("[data-media-scroll]");
     if (sliderControl) {
-      const slider = productDialogContent.querySelector(".variant-grid");
-      const direction = sliderControl.dataset.variantScroll === "next" ? 1 : -1;
+      const slider = productDialogContent.querySelector(".detail-media-options");
+      const direction = sliderControl.dataset.mediaScroll === "next" ? 1 : -1;
       slider?.scrollBy({ left: direction * slider.clientWidth * 0.82, behavior: "smooth" });
       return;
     }
@@ -214,10 +214,16 @@ if (catalogGrid && categoryList) {
       const currentVariant = productDialogContent.querySelector("[data-variant-index][aria-pressed=true]");
       const variantIndex = Number(media.dataset.mediaVariant ?? currentVariant?.dataset.variantIndex ?? 0);
       const scrollTop = productDialog.scrollTop;
+      const slider = productDialogContent.querySelector(".detail-media-options");
+      const scrollLeft = slider?.scrollLeft || 0;
       renderProductDetail(activeProductIndex, variantIndex, index);
       productDialogContent.querySelector(`[data-media-index="${index}"]`)?.focus({ preventScroll: true });
       productDialog.scrollTop = scrollTop;
-      requestAnimationFrame(() => { productDialog.scrollTop = scrollTop; });
+      requestAnimationFrame(() => {
+        productDialog.scrollTop = scrollTop;
+        const updatedSlider = productDialogContent.querySelector(".detail-media-options");
+        if (updatedSlider) updatedSlider.scrollLeft = scrollLeft;
+      });
     }
   });
   productDialog?.addEventListener("click", (event) => {
