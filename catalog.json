@@ -1751,42 +1751,6 @@
     "category": "Solar Fans",
     "variants": [
       {
-        "model": "168",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "No specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-48.jpg"
-      },
-      {
-        "model": "T7",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "Floating circulation fan; no specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-50.jpg"
-      },
-      {
-        "model": "198",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "No specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-53.jpg"
-      },
-      {
         "model": "128",
         "led": "—",
         "battery": "—",
@@ -1796,14 +1760,50 @@
         "carton_qty": "—",
         "notes": "No specification table in catalogue",
         "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-55.jpg"
+        "image": "/assets/fan-styles/128.jpg"
+      },
+      {
+        "model": "138",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "No specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/fan-styles/138.jpg"
+      },
+      {
+        "model": "Bluetooth",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "Bluetooth fan",
+        "source_page": "PDF p.15",
+        "image": "/assets/fan-styles/bluetooth.jpg"
+      },
+      {
+        "model": "T7",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "Circulation fan",
+        "source_page": "PDF p.15",
+        "image": "/assets/fan-styles/t7.jpg"
       }
     ],
     "gallery": [
-      "/assets/white-products/product-48.jpg",
-      "/assets/white-products/product-50.jpg",
-      "/assets/white-products/product-53.jpg",
-      "/assets/white-products/product-55.jpg"
+      "/assets/fan-styles/128.jpg",
+      "/assets/fan-styles/138.jpg",
+      "/assets/fan-styles/bluetooth.jpg",
+      "/assets/fan-styles/t7.jpg"
     ]
   },
   {
@@ -1821,11 +1821,11 @@
         "carton_qty": "—",
         "notes": "No specification table in catalogue",
         "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-54.jpg"
+        "image": "/assets/fan-styles/118.jpg"
       }
     ],
     "gallery": [
-      "/assets/white-products/product-54.jpg"
+      "/assets/fan-styles/118.jpg"
     ]
   },
   {
@@ -1834,6 +1834,30 @@
     "category": "Solar Fans",
     "variants": [
       {
+        "model": "168",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "No specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/fan-styles/168.jpg"
+      },
+      {
+        "model": "198",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "No specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/fan-styles/198.jpg"
+      },
+      {
         "model": "198F",
         "led": "—",
         "battery": "—",
@@ -1841,36 +1865,12 @@
         "size": "—",
         "carton": "—",
         "carton_qty": "—",
-        "notes": "Remote-control model; no specification table in catalogue",
+        "notes": "Remote-control model",
         "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-49.jpg"
+        "image": "/assets/fan-styles/198f.jpg"
       },
       {
-        "model": "T8",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "Bluetooth fan; no specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-51.jpg"
-      },
-      {
-        "model": "138",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "No specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-56.jpg"
-      },
-      {
-        "model": "188 · Black",
+        "model": "188 - Black",
         "led": "—",
         "battery": "—",
         "panel": "—",
@@ -1879,10 +1879,10 @@
         "carton_qty": "—",
         "notes": "No specification table in catalogue",
         "source_page": "PDF p.16",
-        "image": "/assets/white-products/product-57.jpg"
+        "image": "/assets/fan-styles/188-black.jpg"
       },
       {
-        "model": "V218 · Black",
+        "model": "188 - White",
         "led": "—",
         "battery": "—",
         "panel": "—",
@@ -1891,41 +1891,41 @@
         "carton_qty": "—",
         "notes": "No specification table in catalogue",
         "source_page": "PDF p.16",
-        "image": "/assets/white-products/product-58.jpg"
+        "image": "/assets/fan-styles/188-white.jpg"
       },
       {
-        "model": "V218 · White",
+        "model": "V218 - Black",
         "led": "—",
         "battery": "—",
         "panel": "—",
         "size": "—",
         "carton": "—",
         "carton_qty": "—",
-        "notes": "No specification table in catalogue",
+        "notes": "Remote-control model",
         "source_page": "PDF p.16",
-        "image": "/assets/white-products/product-59.jpg"
+        "image": "/assets/fan-styles/v218-black.jpg"
       },
       {
-        "model": "188 · White",
+        "model": "V218 - White",
         "led": "—",
         "battery": "—",
         "panel": "—",
         "size": "—",
         "carton": "—",
         "carton_qty": "—",
-        "notes": "No specification table in catalogue",
+        "notes": "Remote-control model",
         "source_page": "PDF p.16",
-        "image": "/assets/white-products/product-60.jpg"
+        "image": "/assets/fan-styles/v218-white.jpg"
       }
     ],
     "gallery": [
-      "/assets/white-products/product-49.jpg",
-      "/assets/white-products/product-51.jpg",
-      "/assets/white-products/product-56.jpg",
-      "/assets/white-products/product-57.jpg",
-      "/assets/white-products/product-58.jpg",
-      "/assets/white-products/product-59.jpg",
-      "/assets/white-products/product-60.jpg"
+      "/assets/fan-styles/168.jpg",
+      "/assets/fan-styles/198.jpg",
+      "/assets/fan-styles/198f.jpg",
+      "/assets/fan-styles/188-black.jpg",
+      "/assets/fan-styles/188-white.jpg",
+      "/assets/fan-styles/v218-black.jpg",
+      "/assets/fan-styles/v218-white.jpg"
     ]
   },
   {
@@ -1934,20 +1934,20 @@
     "category": "Solar Fans",
     "variants": [
       {
-        "model": "Retractable / compact",
+        "model": "T8",
         "led": "—",
         "battery": "—",
         "panel": "—",
         "size": "—",
         "carton": "—",
         "carton_qty": "—",
-        "notes": "No specification table in catalogue",
+        "notes": "Retractable storage design",
         "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-52.jpg"
+        "image": "/assets/fan-styles/t8.jpg"
       }
     ],
     "gallery": [
-      "/assets/white-products/product-52.jpg"
+      "/assets/fan-styles/t8.jpg"
     ]
   },
   {
