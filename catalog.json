@@ -1747,7 +1747,7 @@
   },
   {
     "source_name": "Solar Fan",
-    "name": "Solar Fan",
+    "name": "Solar Desk Fan",
     "category": "Solar Fans",
     "variants": [
       {
@@ -1763,18 +1763,6 @@
         "image": "/assets/white-products/product-48.jpg"
       },
       {
-        "model": "198F",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "Remote-control model; no specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-49.jpg"
-      },
-      {
         "model": "T7",
         "led": "—",
         "battery": "—",
@@ -1785,30 +1773,6 @@
         "notes": "Floating circulation fan; no specification table in catalogue",
         "source_page": "PDF p.15",
         "image": "/assets/white-products/product-50.jpg"
-      },
-      {
-        "model": "T8",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "Bluetooth fan; no specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-51.jpg"
-      },
-      {
-        "model": "Retractable / compact",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "No specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-52.jpg"
       },
       {
         "model": "198",
@@ -1823,18 +1787,6 @@
         "image": "/assets/white-products/product-53.jpg"
       },
       {
-        "model": "118",
-        "led": "—",
-        "battery": "—",
-        "panel": "—",
-        "size": "—",
-        "carton": "—",
-        "carton_qty": "—",
-        "notes": "No specification table in catalogue",
-        "source_page": "PDF p.15",
-        "image": "/assets/white-products/product-54.jpg"
-      },
-      {
         "model": "128",
         "led": "—",
         "battery": "—",
@@ -1845,6 +1797,65 @@
         "notes": "No specification table in catalogue",
         "source_page": "PDF p.15",
         "image": "/assets/white-products/product-55.jpg"
+      }
+    ],
+    "gallery": [
+      "/assets/white-products/product-48.jpg",
+      "/assets/white-products/product-50.jpg",
+      "/assets/white-products/product-53.jpg",
+      "/assets/white-products/product-55.jpg"
+    ]
+  },
+  {
+    "source_name": "Solar Fan",
+    "name": "Solar Floor Fan",
+    "category": "Solar Fans",
+    "variants": [
+      {
+        "model": "118",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "No specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/white-products/product-54.jpg"
+      }
+    ],
+    "gallery": [
+      "/assets/white-products/product-54.jpg"
+    ]
+  },
+  {
+    "source_name": "Solar Fan",
+    "name": "Solar Pedestal Fan",
+    "category": "Solar Fans",
+    "variants": [
+      {
+        "model": "198F",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "Remote-control model; no specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/white-products/product-49.jpg"
+      },
+      {
+        "model": "T8",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "Bluetooth fan; no specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/white-products/product-51.jpg"
       },
       {
         "model": "138",
@@ -1908,19 +1919,35 @@
       }
     ],
     "gallery": [
-      "/assets/white-products/product-48.jpg",
       "/assets/white-products/product-49.jpg",
-      "/assets/white-products/product-50.jpg",
       "/assets/white-products/product-51.jpg",
-      "/assets/white-products/product-52.jpg",
-      "/assets/white-products/product-53.jpg",
-      "/assets/white-products/product-54.jpg",
-      "/assets/white-products/product-55.jpg",
       "/assets/white-products/product-56.jpg",
       "/assets/white-products/product-57.jpg",
       "/assets/white-products/product-58.jpg",
       "/assets/white-products/product-59.jpg",
       "/assets/white-products/product-60.jpg"
+    ]
+  },
+  {
+    "source_name": "Solar Fan",
+    "name": "Solar Retractable Fan",
+    "category": "Solar Fans",
+    "variants": [
+      {
+        "model": "Retractable / compact",
+        "led": "—",
+        "battery": "—",
+        "panel": "—",
+        "size": "—",
+        "carton": "—",
+        "carton_qty": "—",
+        "notes": "No specification table in catalogue",
+        "source_page": "PDF p.15",
+        "image": "/assets/white-products/product-52.jpg"
+      }
+    ],
+    "gallery": [
+      "/assets/white-products/product-52.jpg"
     ]
   },
   {
