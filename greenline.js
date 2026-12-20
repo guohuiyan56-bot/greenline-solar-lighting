@@ -73,6 +73,14 @@ function detailVariantLabel(variant, index, variants) {
   return differentiator ? `${label} · ${differentiator}` : `${label} · Option ${index + 1}`;
 }
 
+function sourceReference(item, selected) {
+  const page = selected.source_page || "";
+  const original = page.match(/^PDF p\.(\d+)$/);
+  return original
+    ? "Original catalogue spread " + original[1]
+    : (item.source_label || "GREENLINE product catalogue") + " · " + page;
+}
+
 function variantSpecRows(item, selected) {
   const isEnergyStorage = item.category === "Energy Storage";
   return [
@@ -110,15 +118,10 @@ function updateProductVariant(index) {
   hero.classList.remove("is-scene");
   const selectedLabel = productDialogContent.querySelector(".detail-selected-option strong");
   if (selectedLabel) selectedLabel.textContent = label;
-  const firstMedia = productDialogContent.querySelector('[data-media-index="0"]');
-  if (firstMedia) {
-    firstMedia.querySelector("img").src = image;
-    firstMedia.dataset.mediaVariant = String(index);
-    firstMedia.dataset.mediaScene = "false";
-    firstMedia.setAttribute("aria-label", `Show Option: ${label}`);
-  }
-  productDialogContent.querySelectorAll("[data-media-index]").forEach((button) => {
-    const active = button === firstMedia;
+  const mediaButtons = [...productDialogContent.querySelectorAll("[data-media-index]")];
+  const matchingMedia = mediaButtons.find((button) => button.querySelector("img")?.getAttribute("src") === image);
+  mediaButtons.forEach((button) => {
+    const active = button === matchingMedia;
     button.classList.toggle("is-selected", active);
     button.setAttribute("aria-pressed", String(active));
   });
@@ -130,7 +133,7 @@ function updateProductVariant(index) {
   const notes = productDialogContent.querySelector(".detail-notes");
   notes.textContent = selected.notes && selected.notes !== "—" ? selected.notes : "";
   notes.hidden = !notes.textContent;
-  productDialogContent.querySelector(".detail-source").textContent = `${item.source_label || "GREENLINE product catalogue"} · ${selected.source_page || ""}`;
+  productDialogContent.querySelector(".detail-source").textContent = sourceReference(item, selected);
   productDialogContent.querySelector(".detail-enquiry").href = productInquiryHref(item, selected);
 }
 
@@ -176,7 +179,7 @@ function renderProductDetail(productIndex, variantIndex = 0, mediaIndex = 0) {
     <div class="detail-layout"><div class="detail-visual"><div class="detail-image-stage"><img class="detail-hero${currentMedia.scene ? " is-scene" : ""}" src="${escapeHTML(currentMedia.src)}" alt="${escapeHTML(item.name)} — ${escapeHTML(variantLabel(selected, variantIndex))} · ${escapeHTML(currentMedia.label)}"></div>${hasVariantOptions ? `<p class="detail-selected-option"><span>Selected option</span><strong>${escapeHTML(detailVariantLabel(selected, variantIndex, variants))}</strong></p>` : ""}<div class="detail-media-carousel"><button class="detail-media-scroll" type="button" data-media-scroll="prev" aria-label="Previous product images">‹</button><div class="detail-media-options" aria-label="Product and application images">${mediaButtons}</div><button class="detail-media-scroll" type="button" data-media-scroll="next" aria-label="Next product images">›</button></div>${scenes.length ? `<p class="detail-image-note">Application images are illustrative scene references.</p>` : ""}</div>
       <div class="detail-information">${variantControls}
       <section class="detail-specifications" aria-labelledby="specHeading"><h3 id="specHeading">Specifications</h3><dl class="detail-spec-list">${specs || `<div class="detail-spec"><dt>Specifications</dt><dd>${isEnergyStorage ? "Refer to the source catalogue image for full specifications" : "Not listed in catalogue"}</dd></div>`}</dl></section>
-      <p class="detail-notes"${selected.notes && selected.notes !== "—" ? "" : " hidden"}>${escapeHTML(selected.notes && selected.notes !== "—" ? selected.notes : "")}</p><p class="detail-source">${escapeHTML(item.source_label || "GREENLINE product catalogue")} · ${escapeHTML(selected.source_page || "")}</p></div></div><div class="detail-purchase-bar"><div><strong>Need pricing or bulk order details?</strong><span>Contact GREENLINE with your selected option.</span></div><a class="button button-primary detail-enquiry" href="${productInquiryHref(item, selected)}" target="_blank" rel="noopener noreferrer">Request a quote <span aria-hidden="true">→</span></a></div></div>`;
+      <p class="detail-notes"${selected.notes && selected.notes !== "—" ? "" : " hidden"}>${escapeHTML(selected.notes && selected.notes !== "—" ? selected.notes : "")}</p><p class="detail-source">${escapeHTML(sourceReference(item, selected))}</p></div></div><div class="detail-purchase-bar"><div><strong>Need pricing or bulk order details?</strong><span>Contact GREENLINE with your selected option.</span></div><a class="button button-primary detail-enquiry" href="${productInquiryHref(item, selected)}" target="_blank" rel="noopener noreferrer">Request a quote <span aria-hidden="true">→</span></a></div></div>`;
 }
 
 function openProductDetail(index) {

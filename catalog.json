@@ -14,7 +14,7 @@
         "carton_qty": "20pcs",
         "notes": "Adjustable lamp head (180°); push-button, dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.1",
-        "image": "/assets/white-products/product-02.jpg"
+        "image": "/assets/catalog-corrections/pilot.jpg"
       },
       {
         "model": "200W",
@@ -26,13 +26,13 @@
         "carton_qty": "10pcs",
         "notes": "Adjustable lamp head (180°); push-button, dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.1",
-        "image": "/assets/white-products/product-02.jpg"
+        "image": "/assets/catalog-corrections/pilot.jpg"
       }
     ],
     "image": "/assets/white-products/product-02.jpg",
     "source_page": "PDF p.1",
     "gallery": [
-      "/assets/white-products/product-02.jpg"
+      "/assets/catalog-corrections/pilot.jpg"
     ]
   },
   {
@@ -41,7 +41,7 @@
     "category": "Portable & Indoor Lights",
     "variants": [
       {
-        "model": "Configuration A",
+        "model": "",
         "led": "—",
         "battery": "18650 / 4.4 Ah",
         "panel": "6V/6W",
@@ -50,10 +50,10 @@
         "carton_qty": "20pcs",
         "notes": "Power bank function; USB light output",
         "source_page": "PDF p.1",
-        "image": "/assets/white-products/product-03.jpg"
+        "image": "/assets/catalog-corrections/mini.jpg"
       },
       {
-        "model": "Configuration B",
+        "model": "",
         "led": "—",
         "battery": "18650 / 6.6 Ah",
         "panel": "6V/9W",
@@ -62,13 +62,13 @@
         "carton_qty": "10pcs",
         "notes": "Power bank function; USB light output",
         "source_page": "PDF p.1",
-        "image": "/assets/white-products/product-03.jpg"
+        "image": "/assets/catalog-corrections/mini.jpg"
       }
     ],
     "image": "/assets/white-products/product-03.jpg",
     "source_page": "PDF p.1",
     "gallery": [
-      "/assets/white-products/product-03.jpg"
+      "/assets/catalog-corrections/mini.jpg"
     ]
   },
   {
@@ -86,7 +86,7 @@
         "carton_qty": "50 packs",
         "notes": "Power bank, emergency-light and ceiling-light modes.",
         "source_page": "PDF p.1",
-        "image": "/assets/white-products/product-04.jpg"
+        "image": "/assets/catalog-corrections/ceiling.jpg"
       },
       {
         "model": "200W",
@@ -98,13 +98,13 @@
         "carton_qty": "50 packs",
         "notes": "Power bank, emergency-light and ceiling-light modes.",
         "source_page": "PDF p.1",
-        "image": "/assets/white-products/product-04.jpg"
+        "image": "/assets/catalog-corrections/ceiling.jpg"
       }
     ],
     "image": "/assets/white-products/product-04.jpg",
     "source_page": "PDF p.1",
     "gallery": [
-      "/assets/white-products/product-04.jpg"
+      "/assets/catalog-corrections/ceiling.jpg"
     ]
   },
   {
@@ -122,7 +122,7 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.2",
-        "image": "/assets/white-products/product-05.jpg"
+        "image": "/assets/catalog-corrections/tank-0.jpg"
       },
       {
         "model": "1000W",
@@ -134,7 +134,7 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.2",
-        "image": "/assets/white-products/product-05.jpg"
+        "image": "/assets/catalog-corrections/tank-1.jpg"
       },
       {
         "model": "1200W",
@@ -146,13 +146,15 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.2",
-        "image": "/assets/white-products/product-05.jpg"
+        "image": "/assets/catalog-corrections/tank-2.jpg"
       }
     ],
     "image": "/assets/white-products/product-05.jpg",
     "source_page": "PDF p.2",
     "gallery": [
-      "/assets/white-products/product-05.jpg"
+      "/assets/catalog-corrections/tank-0.jpg",
+      "/assets/catalog-corrections/tank-1.jpg",
+      "/assets/catalog-corrections/tank-2.jpg"
     ]
   },
   {
@@ -254,7 +256,7 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.4",
-        "image": "/assets/white-products/product-07.jpg"
+        "image": "/assets/catalog-corrections/bmw-0.jpg"
       },
       {
         "model": "800W",
@@ -266,7 +268,7 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.4",
-        "image": "/assets/white-products/product-07.jpg"
+        "image": "/assets/catalog-corrections/bmw-1.jpg"
       },
       {
         "model": "1000W",
@@ -278,13 +280,15 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.4",
-        "image": "/assets/white-products/product-07.jpg"
+        "image": "/assets/catalog-corrections/bmw-2.jpg"
       }
     ],
     "image": "/assets/white-products/product-07.jpg",
     "source_page": "PDF p.4",
     "gallery": [
-      "/assets/white-products/product-07.jpg"
+      "/assets/catalog-corrections/bmw-0.jpg",
+      "/assets/catalog-corrections/bmw-1.jpg",
+      "/assets/catalog-corrections/bmw-2.jpg"
     ]
   },
   {
@@ -302,7 +306,7 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.4",
-        "image": "/assets/white-products/product-08.jpg"
+        "image": "/assets/catalog-corrections/mercedes-0.jpg"
       },
       {
         "model": "800W",
@@ -314,7 +318,7 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.4",
-        "image": "/assets/white-products/product-08.jpg"
+        "image": "/assets/catalog-corrections/mercedes-1.jpg"
       },
       {
         "model": "1000W",
@@ -326,13 +330,15 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.4",
-        "image": "/assets/white-products/product-08.jpg"
+        "image": "/assets/catalog-corrections/mercedes-2.jpg"
       }
     ],
     "image": "/assets/white-products/product-08.jpg",
     "source_page": "PDF p.4",
     "gallery": [
-      "/assets/white-products/product-08.jpg"
+      "/assets/catalog-corrections/mercedes-0.jpg",
+      "/assets/catalog-corrections/mercedes-1.jpg",
+      "/assets/catalog-corrections/mercedes-2.jpg"
     ]
   },
   {
