@@ -7,7 +7,7 @@
       {
         "model": "100W",
         "led": "3030/70 pcs",
-        "battery": "18650 / 4.4 Ah",
+        "battery": "18650/4.4A (catalogue notation; unit to confirm)",
         "panel": "6V/6W",
         "size": "180×272mm",
         "carton": "570×330×395mm",
@@ -19,7 +19,7 @@
       {
         "model": "200W",
         "led": "3030/100 pcs",
-        "battery": "18650 / 6.6 Ah",
+        "battery": "18650/6.6A (catalogue notation; unit to confirm)",
         "panel": "6V/9W",
         "size": "235×350mm",
         "carton": "365×330×505mm",
@@ -43,7 +43,7 @@
       {
         "model": "",
         "led": "—",
-        "battery": "18650 / 4.4 Ah",
+        "battery": "18650/4.4A (catalogue notation; unit to confirm)",
         "panel": "6V/6W",
         "size": "180×272mm",
         "carton": "570×330×395mm",
@@ -55,7 +55,7 @@
       {
         "model": "",
         "led": "—",
-        "battery": "18650 / 6.6 Ah",
+        "battery": "18650/6.6A (catalogue notation; unit to confirm)",
         "panel": "6V/9W",
         "size": "235×350mm",
         "carton": "365×330×505mm",
@@ -79,7 +79,7 @@
       {
         "model": "100W",
         "led": "3030/70 pcs",
-        "battery": "18650 / 1200 mAh",
+        "battery": "18650/1200A (catalogue notation; unit to confirm)",
         "panel": "6V/2W",
         "size": "170×60×40mm",
         "carton": "To be confirmed",
@@ -91,7 +91,7 @@
       {
         "model": "200W",
         "led": "3030/100 pcs",
-        "battery": "18650 / 2000 mAh",
+        "battery": "18650/2000A (catalogue notation; unit to confirm)",
         "panel": "6V/2W",
         "size": "232×60×40mm",
         "carton": "To be confirmed",
@@ -115,7 +115,7 @@
       {
         "model": "800W",
         "led": "2835/800 pcs",
-        "battery": "3.2V / 10000 mAh",
+        "battery": "3.2v/10000ma (catalogue notation; unit to confirm)",
         "panel": "6V/12W",
         "size": "600×242×50mm",
         "carton": "42.5×25×62cm",
@@ -127,7 +127,7 @@
       {
         "model": "1000W",
         "led": "2835/1000 pcs",
-        "battery": "3.2V / 15000 mAh",
+        "battery": "3.2v/15000ma (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "700×240×50mm",
         "carton": "42.5×25.5×72cm",
@@ -139,7 +139,7 @@
       {
         "model": "1200W",
         "led": "2835/1200 pcs",
-        "battery": "3.2V / 18000 mAh",
+        "battery": "3.2v/18000ma (catalogue notation; unit to confirm)",
         "panel": "6V/18W",
         "size": "782×242×50mm",
         "carton": "42.5×25.5×80cm",
@@ -165,80 +165,85 @@
       {
         "model": "300W",
         "led": "5054/45 pcs",
-        "battery": "15000 mAh",
+        "battery": "15000ma (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "510×215mm",
         "carton": "52.5×22×9cm",
         "carton_qty": "1pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.3",
-        "image": "/assets/white-products/product-06.jpg"
+        "image": "/assets/catalog-corrections/p3-multi-facet-0.jpg"
       },
       {
         "model": "500W",
         "led": "5054/69 pcs",
-        "battery": "20000 mAh",
+        "battery": "20000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "510×215mm",
         "carton": "52.5×22×9cm",
         "carton_qty": "1pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.3",
-        "image": "/assets/white-products/product-06.jpg"
+        "image": "/assets/catalog-corrections/p3-multi-facet-1.jpg"
       },
       {
         "model": "800W",
         "led": "5054/56 pcs",
-        "battery": "20000 mAh",
+        "battery": "20000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "510×215mm",
         "carton": "60×23×10cm",
         "carton_qty": "1pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.3",
-        "image": "/assets/white-products/product-06.jpg"
+        "image": "/assets/catalog-corrections/p3-multi-facet-2.jpg"
       },
       {
         "model": "1000W",
         "led": "5054/60 pcs",
-        "battery": "25000 mAh",
+        "battery": "25000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "590×220mm",
         "carton": "60×23×10cm",
         "carton_qty": "1pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.3",
-        "image": "/assets/white-products/product-06.jpg"
+        "image": "/assets/catalog-corrections/p3-multi-facet-3.jpg"
       },
       {
         "model": "1200W",
         "led": "5054/81 pcs",
-        "battery": "30000 mAh",
+        "battery": "30000ma (catalogue notation; unit to confirm)",
         "panel": "6V/35W",
         "size": "590×220mm",
         "carton": "60×23×10cm",
         "carton_qty": "1pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.3",
-        "image": "/assets/white-products/product-06.jpg"
+        "image": "/assets/catalog-corrections/p3-multi-facet-4.jpg"
       },
       {
         "model": "1500W",
         "led": "5054/88 pcs",
-        "battery": "40000 mAh",
+        "battery": "40000ma (catalogue notation; unit to confirm)",
         "panel": "6V/50W",
         "size": "590×220mm",
         "carton": "60×23×10cm",
         "carton_qty": "1pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.3",
-        "image": "/assets/white-products/product-06.jpg"
+        "image": "/assets/catalog-corrections/p3-multi-facet-5.jpg"
       }
     ],
     "image": "/assets/white-products/product-06.jpg",
     "source_page": "PDF p.3",
     "gallery": [
-      "/assets/white-products/product-06.jpg"
+      "/assets/catalog-corrections/p3-multi-facet-0.jpg",
+      "/assets/catalog-corrections/p3-multi-facet-1.jpg",
+      "/assets/catalog-corrections/p3-multi-facet-2.jpg",
+      "/assets/catalog-corrections/p3-multi-facet-3.jpg",
+      "/assets/catalog-corrections/p3-multi-facet-4.jpg",
+      "/assets/catalog-corrections/p3-multi-facet-5.jpg"
     ]
   },
   {
@@ -249,7 +254,7 @@
       {
         "model": "600W",
         "led": "5730/576 pcs",
-        "battery": "3.2V / 15000 mAh",
+        "battery": "3.2V/15000ma (catalogue notation; unit to confirm)",
         "panel": "6V/18W",
         "size": "440×340×90mm",
         "carton": "43×36×47cm",
@@ -261,7 +266,7 @@
       {
         "model": "800W",
         "led": "5730/864 pcs",
-        "battery": "3.2V / 20000 mAh",
+        "battery": "3.2V/20000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "600×340×90mm",
         "carton": "42.5×36×62cm",
@@ -273,7 +278,7 @@
       {
         "model": "1000W",
         "led": "5730/1152 pcs",
-        "battery": "3.2V / 25000 mAh",
+        "battery": "3.2V/25000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "680×340×90mm",
         "carton": "42.5×36×70cm",
@@ -299,7 +304,7 @@
       {
         "model": "600W",
         "led": "5730/480 pcs",
-        "battery": "3.2V / 15000 mAh",
+        "battery": "3.2V/15000ma (catalogue notation; unit to confirm)",
         "panel": "6V/18W",
         "size": "35×8×45.3cm",
         "carton": "43×36×47cm",
@@ -311,7 +316,7 @@
       {
         "model": "800W",
         "led": "5730/640 pcs",
-        "battery": "3.2V / 20000 mAh",
+        "battery": "3.2V/20000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "60.5×8×35cm",
         "carton": "42.5×36×62cm",
@@ -323,7 +328,7 @@
       {
         "model": "1000W",
         "led": "5730/800 pcs",
-        "battery": "3.2V / 25000 mAh",
+        "battery": "3.2V/25000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "68×8.5×35cm",
         "carton": "42.5×36×70cm",
@@ -349,80 +354,85 @@
       {
         "model": "30W",
         "led": "2835/80 pcs",
-        "battery": "4000 mAh",
+        "battery": "4000ma (catalogue notation; unit to confirm)",
         "panel": "6V/4W",
         "size": "288×190×50mm",
         "carton": "310×335×410mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-09.jpg"
+        "image": "/assets/catalog-corrections/p5-078-0.jpg"
       },
       {
         "model": "60W",
         "led": "2865/160 pcs",
-        "battery": "6000 mAh",
+        "battery": "6000ma (catalogue notation; unit to confirm)",
         "panel": "6V/6W",
         "size": "378×190×50mm",
         "carton": "400×335×410mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote and motion sensing; LED type is printed as 2865",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-09.jpg"
+        "image": "/assets/catalog-corrections/p5-078-1.jpg"
       },
       {
         "model": "90W",
         "led": "2835/240 pcs",
-        "battery": "8000 mAh",
+        "battery": "8000ma (catalogue notation; unit to confirm)",
         "panel": "6V/8W",
         "size": "498×190×52mm",
         "carton": "520×335×410mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-09.jpg"
+        "image": "/assets/catalog-corrections/p5-078-2.jpg"
       },
       {
         "model": "120W",
         "led": "2835/320 pcs",
-        "battery": "10000 mAh",
+        "battery": "10000ma (catalogue notation; unit to confirm)",
         "panel": "6V/12W",
         "size": "588×190×54mm",
         "carton": "620×335×410mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-09.jpg"
+        "image": "/assets/catalog-corrections/p5-078-3.jpg"
       },
       {
         "model": "150W",
         "led": "2835/400 pcs",
-        "battery": "12000 mAh",
+        "battery": "12000ma (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "700×190×55mm",
         "carton": "725×335×410mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-09.jpg"
+        "image": "/assets/catalog-corrections/p5-078-4.jpg"
       },
       {
         "model": "200W",
         "led": "2835/480 pcs",
-        "battery": "15000 mAh",
+        "battery": "15000ma (catalogue notation; unit to confirm)",
         "panel": "6V/18W",
         "size": "790×190×55mm",
         "carton": "815×335×410mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-09.jpg"
+        "image": "/assets/catalog-corrections/p5-078-5.jpg"
       }
     ],
     "image": "/assets/white-products/product-09.jpg",
     "source_page": "PDF p.5",
     "gallery": [
-      "/assets/white-products/product-09.jpg"
+      "/assets/catalog-corrections/p5-078-0.jpg",
+      "/assets/catalog-corrections/p5-078-1.jpg",
+      "/assets/catalog-corrections/p5-078-2.jpg",
+      "/assets/catalog-corrections/p5-078-3.jpg",
+      "/assets/catalog-corrections/p5-078-4.jpg",
+      "/assets/catalog-corrections/p5-078-5.jpg"
     ]
   },
   {
@@ -440,7 +450,7 @@
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor, remote and motion sensing. Source prints battery capacity as “10AM”; confirm the unit before quoting.",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-10.jpg"
+        "image": "/assets/catalog-corrections/p5-kings-0.jpg"
       },
       {
         "model": "800W",
@@ -452,13 +462,14 @@
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote and motion sensing. Source prints battery capacity as “20AM”; confirm the unit before quoting.",
         "source_page": "PDF p.5",
-        "image": "/assets/white-products/product-10.jpg"
+        "image": "/assets/catalog-corrections/p5-kings-1.jpg"
       }
     ],
     "image": "/assets/white-products/product-10.jpg",
     "source_page": "PDF p.5",
     "gallery": [
-      "/assets/white-products/product-10.jpg"
+      "/assets/catalog-corrections/p5-kings-0.jpg",
+      "/assets/catalog-corrections/p5-kings-1.jpg"
     ]
   },
   {
@@ -469,7 +480,7 @@
       {
         "model": "500W",
         "led": "5730/805 pcs",
-        "battery": "30000 mAh",
+        "battery": "30000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "495×210×60mm",
         "carton": "61×41×17cm",
@@ -481,7 +492,7 @@
       {
         "model": "1000W",
         "led": "2835/1272 pcs",
-        "battery": "35000 mAh",
+        "battery": "35000ma (catalogue notation; unit to confirm)",
         "panel": "6V/35W",
         "size": "495×210×60mm",
         "carton": "71×41×17cm",
@@ -493,7 +504,7 @@
       {
         "model": "200W · 4-head",
         "led": "360 white LEDs; 320 tri-color LEDs",
-        "battery": "25000 mAh",
+        "battery": "25000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "495×210×60mm",
         "carton": "61×41×17cm",
@@ -505,7 +516,7 @@
       {
         "model": "300W · 6-head",
         "led": "432 white LEDs; 300 tri-color LEDs",
-        "battery": "30000 mAh",
+        "battery": "30000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "495×210×60mm",
         "carton": "61×41×17cm",
@@ -529,7 +540,7 @@
       {
         "model": "100W",
         "led": "5730/187 pcs",
-        "battery": "15000 mAh",
+        "battery": "15000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "470×190×90mm",
         "carton": "61×44×17cm",
@@ -541,7 +552,7 @@
       {
         "model": "120W",
         "led": "5730/317 pcs",
-        "battery": "25000 mAh",
+        "battery": "25000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "470×190×90mm",
         "carton": "61×44×17cm",
@@ -553,7 +564,7 @@
       {
         "model": "200W",
         "led": "5730/357 pcs",
-        "battery": "30000 mAh",
+        "battery": "30000ma (catalogue notation; unit to confirm)",
         "panel": "6V/35W",
         "size": "575×235×90mm",
         "carton": "71×46×17.5cm",
@@ -565,7 +576,7 @@
       {
         "model": "300W",
         "led": "5730/573 pcs",
-        "battery": "35000 mAh",
+        "battery": "35000ma (catalogue notation; unit to confirm)",
         "panel": "6V/40W",
         "size": "575×235×90mm",
         "carton": "71×46×17.5cm",
@@ -589,56 +600,59 @@
       {
         "model": "90W",
         "led": "5730/336 pcs",
-        "battery": "8000 mAh",
+        "battery": "8000ma (catalogue notation; unit to confirm)",
         "panel": "6V/8W",
         "size": "241×488×66mm",
         "carton": "465×365×500mm",
         "carton_qty": "5pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-13.jpg"
+        "image": "/assets/catalog-corrections/p7-shenzhou-0.jpg"
       },
       {
         "model": "120W",
         "led": "5730/448 pcs",
-        "battery": "12000 mAh",
+        "battery": "12000ma (catalogue notation; unit to confirm)",
         "panel": "6V/12W",
         "size": "241×594×66mm",
         "carton": "505×365×615mm",
         "carton_qty": "4pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-13.jpg"
+        "image": "/assets/catalog-corrections/p7-shenzhou-1.jpg"
       },
       {
         "model": "150W",
         "led": "5730/560 pcs",
-        "battery": "16000 mAh",
+        "battery": "16000ma (catalogue notation; unit to confirm)",
         "panel": "6V/16W",
         "size": "241×693×66mm",
         "carton": "505×365×715mm",
         "carton_qty": "4pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-13.jpg"
+        "image": "/assets/catalog-corrections/p7-shenzhou-2.jpg"
       },
       {
         "model": "180W",
         "led": "5730/672 pcs",
-        "battery": "18000 mAh",
+        "battery": "18000ma (catalogue notation; unit to confirm)",
         "panel": "6V/18W",
         "size": "241×748×66mm",
         "carton": "760×365×260mm",
         "carton_qty": "4pcs",
         "notes": "Dusk-to-dawn sensor, remote control and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-13.jpg"
+        "image": "/assets/catalog-corrections/p7-shenzhou-3.jpg"
       }
     ],
     "image": "/assets/white-products/product-13.jpg",
     "source_page": "PDF p.7",
     "gallery": [
-      "/assets/white-products/product-13.jpg"
+      "/assets/catalog-corrections/p7-shenzhou-0.jpg",
+      "/assets/catalog-corrections/p7-shenzhou-1.jpg",
+      "/assets/catalog-corrections/p7-shenzhou-2.jpg",
+      "/assets/catalog-corrections/p7-shenzhou-3.jpg"
     ]
   },
   {
@@ -649,47 +663,49 @@
       {
         "model": "500W",
         "led": "5730/280 pcs",
-        "battery": "3.2V / 12000 mAh",
+        "battery": "3.2v/12000ma (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "450×350×65mm",
         "carton": "51.5×38×40cm",
         "carton_qty": "5pcs",
         "notes": "Three LED configurations; dusk-to-dawn sensor, remote and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-14.jpg",
+        "image": "/assets/catalog-corrections/p7-pursuer-0.jpg",
         "option_label": "500W · 5730/280 pcs"
       },
       {
         "model": "500W",
         "led": "5730/320 pcs",
-        "battery": "3.2V / 12000 mAh",
+        "battery": "3.2v/12000ma (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "450×350×65mm",
         "carton": "51.5×38×40cm",
         "carton_qty": "5pcs",
         "notes": "Three LED configurations; dusk-to-dawn sensor, remote and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-14.jpg",
+        "image": "/assets/catalog-corrections/p7-pursuer-1.jpg",
         "option_label": "500W · 5730/320 pcs"
       },
       {
         "model": "500W",
         "led": "2835/720 pcs",
-        "battery": "3.2V / 12000 mAh",
+        "battery": "3.2v/12000ma (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "450×350×65mm",
         "carton": "51.5×38×40cm",
         "carton_qty": "5pcs",
         "notes": "Three LED configurations; dusk-to-dawn sensor, remote and motion sensing",
         "source_page": "PDF p.7",
-        "image": "/assets/white-products/product-14.jpg",
+        "image": "/assets/catalog-corrections/p7-pursuer-2.jpg",
         "option_label": "500W · 2835/720 pcs"
       }
     ],
     "image": "/assets/white-products/product-14.jpg",
     "source_page": "PDF p.7",
     "gallery": [
-      "/assets/white-products/product-14.jpg"
+      "/assets/catalog-corrections/p7-pursuer-0.jpg",
+      "/assets/catalog-corrections/p7-pursuer-1.jpg",
+      "/assets/catalog-corrections/p7-pursuer-2.jpg"
     ]
   },
   {
@@ -700,7 +716,7 @@
       {
         "model": "25W",
         "led": "2835/170 pcs",
-        "battery": "3.2V / 2200 mAh",
+        "battery": "3.2V/2200mA (catalogue notation; unit to confirm)",
         "panel": "6V / 3W (plastic frame)",
         "size": "131×147×47mm",
         "carton": "470×370×305mm",
@@ -712,7 +728,7 @@
       {
         "model": "50W",
         "led": "2835/252 pcs",
-        "battery": "3.2V / 3000 mAh",
+        "battery": "3.2v/3000mA (catalogue notation; unit to confirm)",
         "panel": "6V / 3W (plastic frame)",
         "size": "185×160×56mm",
         "carton": "470×445×360mm",
@@ -724,7 +740,7 @@
       {
         "model": "100W",
         "led": "2835/362 pcs",
-        "battery": "3.2V / 4500 mAh",
+        "battery": "3.2v/4500mA (catalogue notation; unit to confirm)",
         "panel": "6V / 6W (plastic frame)",
         "size": "220×195×71mm",
         "carton": "495×290×440mm",
@@ -736,7 +752,7 @@
       {
         "model": "300W",
         "led": "2835/610 pcs",
-        "battery": "3.2V / 6000 mAh",
+        "battery": "3.2v/6000mA (catalogue notation; unit to confirm)",
         "panel": "6V / 8W (aluminum frame)",
         "size": "220×245×80mm",
         "carton": "545×345×505mm",
@@ -748,7 +764,7 @@
       {
         "model": "500W",
         "led": "2835/918 pcs",
-        "battery": "3.2V / 10000 mAh",
+        "battery": "3.2V/10000mA (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "300×260×90mm",
         "carton": "Not listed in catalogue",
@@ -772,7 +788,7 @@
       {
         "model": "25W",
         "led": "5730/54 pcs",
-        "battery": "3.2V / 5000 mAh",
+        "battery": "3.2v/5000mA (catalogue notation; unit to confirm)",
         "panel": "6V/6W",
         "size": "185×140×45mm",
         "carton": "390×270×355mm",
@@ -784,7 +800,7 @@
       {
         "model": "40W",
         "led": "5730/80 pcs",
-        "battery": "3.2V / 10000 mAh",
+        "battery": "3.2V/10000mA (catalogue notation; unit to confirm)",
         "panel": "6V/12W",
         "size": "230×185×45mm",
         "carton": "485×395×425mm",
@@ -796,7 +812,7 @@
       {
         "model": "60W",
         "led": "5730/132 pcs",
-        "battery": "3.2V / 15000 mAh",
+        "battery": "3.2V/15000mA (catalogue notation; unit to confirm)",
         "panel": "6V/18W",
         "size": "245×200×70mm",
         "carton": "485×280×465mm",
@@ -808,7 +824,7 @@
       {
         "model": "100W",
         "led": "5730/225 pcs",
-        "battery": "3.2V / 20000 mAh",
+        "battery": "3.2V/20000mA (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "295×240×70mm",
         "carton": "410×325×280mm",
@@ -820,7 +836,7 @@
       {
         "model": "200W",
         "led": "5730/400 pcs",
-        "battery": "3.2V / 25000 mAh",
+        "battery": "3.2V/25000mA (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "350×280×90mm",
         "carton": "505×360×310mm",
@@ -832,7 +848,7 @@
       {
         "model": "300W",
         "led": "5730/648 pcs",
-        "battery": "3.2V / 30000 mAh",
+        "battery": "3.2v/30000mA (catalogue notation; unit to confirm)",
         "panel": "6V/35W",
         "size": "400×310×90mm",
         "carton": "470×420×345mm",
@@ -856,7 +872,7 @@
       {
         "model": "30W",
         "led": "Four-in-one / 72 LEDs",
-        "battery": "1800 mAh",
+        "battery": "1800ma (catalogue notation; unit to confirm)",
         "panel": "3W",
         "size": "16×13×4.5cm",
         "carton": "54×34.5×29cm",
@@ -868,7 +884,7 @@
       {
         "model": "40W",
         "led": "Four-in-one / 128 LEDs",
-        "battery": "5000 mAh",
+        "battery": "5000ma (catalogue notation; unit to confirm)",
         "panel": "8W",
         "size": "19.5×15×5cm",
         "carton": "59.5×29×35cm",
@@ -880,7 +896,7 @@
       {
         "model": "60W",
         "led": "Four-in-one / 200 LEDs",
-        "battery": "8000 mAh",
+        "battery": "8000ma (catalogue notation; unit to confirm)",
         "panel": "12W",
         "size": "24×18×5cm",
         "carton": "50.5×28×39cm",
@@ -892,7 +908,7 @@
       {
         "model": "100W",
         "led": "Four-in-one / 308 LEDs",
-        "battery": "12000 mAh",
+        "battery": "12000ma (catalogue notation; unit to confirm)",
         "panel": "15W",
         "size": "26×20×5cm",
         "carton": "55×28×43cm",
@@ -904,7 +920,7 @@
       {
         "model": "200W",
         "led": "Four-in-one / 332 LEDs",
-        "battery": "15000 mAh",
+        "battery": "15000ma (catalogue notation; unit to confirm)",
         "panel": "18W",
         "size": "30×24×5cm",
         "carton": "55×31.5×26cm",
@@ -916,7 +932,7 @@
       {
         "model": "300W",
         "led": "Four-in-one / 644 LEDs",
-        "battery": "20000 mAh",
+        "battery": "20000ma (catalogue notation; unit to confirm)",
         "panel": "25W",
         "size": "35.5×28×6cm",
         "carton": "70×37×30.5cm",
@@ -940,7 +956,7 @@
       {
         "model": "50W",
         "led": "3030/75 pcs",
-        "battery": "3.2V / 12000 mAh",
+        "battery": "3.2V/12000mA (catalogue notation; unit to confirm)",
         "panel": "6V/12W",
         "size": "242×182×70mm",
         "carton": "44.5×39.5×26.5cm",
@@ -952,7 +968,7 @@
       {
         "model": "100W",
         "led": "3030/110 pcs",
-        "battery": "3.2V / 18000 mAh",
+        "battery": "3.2V/18000mA (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "260×200×70mm",
         "carton": "Not listed in catalogue",
@@ -964,7 +980,7 @@
       {
         "model": "200W",
         "led": "3030/142 pcs",
-        "battery": "3.2V / 20000 mAh",
+        "battery": "3.2V/20000mA (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "296×237×75mm",
         "carton": "44.5×32×26cm",
@@ -976,7 +992,7 @@
       {
         "model": "300W",
         "led": "3030/231 pcs",
-        "battery": "3.2V / 25000 mAh",
+        "battery": "3.2V/25000mA (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "360×290×75mm",
         "carton": "44.5×38×31cm",
@@ -1000,7 +1016,7 @@
       {
         "model": "50W",
         "led": "2835/140 pcs",
-        "battery": "3.2V / 10000 mAh",
+        "battery": "3.2v/10000mA (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "195×170×55mm",
         "carton": "42×31×36.7cm",
@@ -1012,7 +1028,7 @@
       {
         "model": "100W",
         "led": "2835/216 pcs",
-        "battery": "3.2V / 15000 mAh",
+        "battery": "3.2V/15000mA (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "240×195×55mm",
         "carton": "61×21×26cm",
@@ -1024,7 +1040,7 @@
       {
         "model": "200W",
         "led": "2835/396 pcs",
-        "battery": "3.2V / 20000 mAh",
+        "battery": "3.2V/20000mA (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "300×240×55mm",
         "carton": "51×30.5×33cm",
@@ -1036,7 +1052,7 @@
       {
         "model": "300W",
         "led": "2835/600 pcs",
-        "battery": "3.2V / 25000 mAh",
+        "battery": "3.2V/25000mA (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "370×265×55mm",
         "carton": "56×31×39cm",
@@ -1060,56 +1076,59 @@
       {
         "model": "60W",
         "led": "2835/96 pcs",
-        "battery": "3.2V / 6000 mAh",
+        "battery": "3.2v/6000ma (catalogue notation; unit to confirm)",
         "panel": "6V/10W",
         "size": "230×230×50mm",
         "carton": "330×260×500mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.10",
-        "image": "/assets/white-products/product-20.jpg"
+        "image": "/assets/catalog-corrections/audit-p10-solar-0.jpg"
       },
       {
         "model": "100W",
         "led": "2835/136 pcs",
-        "battery": "3.2V / 10000 mAh",
+        "battery": "3.2v/10000mA (catalogue notation; unit to confirm)",
         "panel": "6V/15W",
         "size": "280×280×65mm",
         "carton": "580×350×300mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.10",
-        "image": "/assets/white-products/product-20.jpg"
+        "image": "/assets/catalog-corrections/audit-p10-solar-1.jpg"
       },
       {
         "model": "200W",
         "led": "2835/200 pcs",
-        "battery": "3.2V / 15000 mAh",
+        "battery": "3.2V/15000mA (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "310×310×65mm",
         "carton": "740×340×350mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.10",
-        "image": "/assets/white-products/product-20.jpg"
+        "image": "/assets/catalog-corrections/audit-p10-solar-2.jpg"
       },
       {
         "model": "300W",
         "led": "2835/400 pcs",
-        "battery": "3.2V / 20000 mAh",
+        "battery": "3.2V/20000mA (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "360×360×65mm",
         "carton": "745×400×400mm",
         "carton_qty": "10pcs",
         "notes": "Dusk-to-dawn sensor and remote control",
         "source_page": "PDF p.10",
-        "image": "/assets/white-products/product-20.jpg"
+        "image": "/assets/catalog-corrections/audit-p10-solar-3.jpg"
       }
     ],
     "image": "/assets/white-products/product-20.jpg",
     "source_page": "PDF p.10",
     "gallery": [
-      "/assets/white-products/product-20.jpg"
+      "/assets/catalog-corrections/audit-p10-solar-0.jpg",
+      "/assets/catalog-corrections/audit-p10-solar-1.jpg",
+      "/assets/catalog-corrections/audit-p10-solar-2.jpg",
+      "/assets/catalog-corrections/audit-p10-solar-3.jpg"
     ]
   },
   {
@@ -1127,13 +1146,13 @@
         "carton_qty": "40pcs",
         "notes": "3 brightness levels, power bank and red / blue flash",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-21.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-eight-cup-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-21.jpg",
     "source_page": "PDF p.11",
     "gallery": [
-      "/assets/white-products/product-21.jpg"
+      "/assets/catalog-corrections/audit-p11-eight-cup-0.jpg"
     ]
   },
   {
@@ -1151,13 +1170,13 @@
         "carton_qty": "Not listed in catalogue",
         "notes": "3 brightness levels, power bank and red / blue flash",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-22.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-solar-charging-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-22.jpg",
     "source_page": "PDF p.11",
     "gallery": [
-      "/assets/white-products/product-22.jpg"
+      "/assets/catalog-corrections/audit-p11-solar-charging-0.jpg"
     ]
   },
   {
@@ -1175,7 +1194,7 @@
         "carton_qty": "30pcs",
         "notes": "Models shown together on the same catalogue page",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-23.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-cs-0.jpg"
       },
       {
         "model": "CS-4 / 80W",
@@ -1187,7 +1206,7 @@
         "carton_qty": "30pcs",
         "notes": "Models shown together on the same catalogue page",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-24.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-cs-1.jpg"
       },
       {
         "model": "CS-2 / 80W",
@@ -1199,7 +1218,7 @@
         "carton_qty": "30pcs",
         "notes": "Models shown together on the same catalogue page",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-25.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-cs-2.jpg"
       },
       {
         "model": "CS-7 / 50W",
@@ -1211,40 +1230,40 @@
         "carton_qty": "60pcs",
         "notes": "Models shown together on the same catalogue page",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-26.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-cs-3.jpg"
       },
       {
         "model": "CS-8 / 80W",
         "led": "5730/348 pcs",
-        "battery": "15000 mAh",
+        "battery": "15000MA (catalogue notation; unit to confirm)",
         "panel": "—",
         "size": "21.5×17×4.5cm",
         "carton": "50×30×41cm",
         "carton_qty": "20pcs",
         "notes": "Models shown together on the same catalogue page",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-27.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-cs-4.jpg"
       },
       {
         "model": "CS-9 / 50W",
         "led": "2835/66 pcs",
-        "battery": "2000 mAh",
+        "battery": "2000MA (catalogue notation; unit to confirm)",
         "panel": "—",
         "size": "16.2×9.7×3.5cm",
         "carton": "39×39×32cm",
         "carton_qty": "60pcs",
         "notes": "Models shown together on the same catalogue page",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-28.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-cs-5.jpg"
       }
     ],
     "gallery": [
-      "/assets/white-products/product-23.jpg",
-      "/assets/white-products/product-24.jpg",
-      "/assets/white-products/product-25.jpg",
-      "/assets/white-products/product-26.jpg",
-      "/assets/white-products/product-27.jpg",
-      "/assets/white-products/product-28.jpg"
+      "/assets/catalog-corrections/audit-p11-cs-0.jpg",
+      "/assets/catalog-corrections/audit-p11-cs-1.jpg",
+      "/assets/catalog-corrections/audit-p11-cs-2.jpg",
+      "/assets/catalog-corrections/audit-p11-cs-3.jpg",
+      "/assets/catalog-corrections/audit-p11-cs-4.jpg",
+      "/assets/catalog-corrections/audit-p11-cs-5.jpg"
     ]
   },
   {
@@ -1262,13 +1281,13 @@
         "carton_qty": "Not listed in catalogue",
         "notes": "Side light, separate flashlight and Bluetooth; features as printed",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-29.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-multifunction-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-29.jpg",
     "source_page": "PDF p.11",
     "gallery": [
-      "/assets/white-products/product-29.jpg"
+      "/assets/catalog-corrections/audit-p11-multifunction-0.jpg"
     ]
   },
   {
@@ -1286,13 +1305,13 @@
         "carton_qty": "30pcs",
         "notes": "3 brightness levels, power bank and red / blue flash",
         "source_page": "PDF p.11",
-        "image": "/assets/white-products/product-30.jpg"
+        "image": "/assets/catalog-corrections/audit-p11-folding-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-30.jpg",
     "source_page": "PDF p.11",
     "gallery": [
-      "/assets/white-products/product-30.jpg"
+      "/assets/catalog-corrections/audit-p11-folding-0.jpg"
     ]
   },
   {
@@ -1334,13 +1353,13 @@
         "carton_qty": "Not listed in catalogue",
         "notes": "Power and carton dimensions not listed",
         "source_page": "PDF p.12",
-        "image": "/assets/white-products/product-32.jpg"
+        "image": "/assets/catalog-corrections/audit-p12-running-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-32.jpg",
     "source_page": "PDF p.12",
     "gallery": [
-      "/assets/white-products/product-32.jpg"
+      "/assets/catalog-corrections/audit-p12-running-0.jpg"
     ]
   },
   {
@@ -1358,13 +1377,13 @@
         "carton_qty": "Not listed in catalogue",
         "notes": "Power and carton dimensions not listed",
         "source_page": "PDF p.12",
-        "image": "/assets/white-products/product-33.jpg"
+        "image": "/assets/catalog-corrections/audit-p12-neptune-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-33.jpg",
     "source_page": "PDF p.12",
     "gallery": [
-      "/assets/white-products/product-33.jpg"
+      "/assets/catalog-corrections/audit-p12-neptune-0.jpg"
     ]
   },
   {
@@ -1375,20 +1394,20 @@
       {
         "model": "Power not listed",
         "led": "2835/1350 pcs",
-        "battery": "18000mAh",
+        "battery": "18000ma (catalogue notation; unit to confirm)",
         "panel": "6V/25W",
         "size": "615×100×615mm",
         "carton": "Not listed in catalogue",
         "carton_qty": "Not listed in catalogue",
         "notes": "Power and carton dimensions not listed",
         "source_page": "PDF p.12",
-        "image": "/assets/white-products/product-34.jpg"
+        "image": "/assets/catalog-corrections/audit-p12-18-head-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-34.jpg",
     "source_page": "PDF p.12",
     "gallery": [
-      "/assets/white-products/product-34.jpg"
+      "/assets/catalog-corrections/audit-p12-18-head-0.jpg"
     ]
   },
   {
@@ -1399,20 +1418,20 @@
       {
         "model": "Power not listed",
         "led": "5730/1068 pcs",
-        "battery": "20000mAh",
+        "battery": "20000ma (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "610×90×610mm",
         "carton": "Not listed in catalogue",
         "carton_qty": "Not listed in catalogue",
         "notes": "Power and carton dimensions not listed",
         "source_page": "PDF p.12",
-        "image": "/assets/white-products/product-35.jpg"
+        "image": "/assets/catalog-corrections/audit-p12-overlord-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-35.jpg",
     "source_page": "PDF p.12",
     "gallery": [
-      "/assets/white-products/product-35.jpg"
+      "/assets/catalog-corrections/audit-p12-overlord-0.jpg"
     ]
   },
   {
@@ -1423,7 +1442,7 @@
       {
         "model": "300W",
         "led": "2835/1280 pcs",
-        "battery": "18000 mAh",
+        "battery": "18000ma (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "550×550×130mm",
         "carton": "67×57×57cm",
@@ -1435,7 +1454,7 @@
       {
         "model": "500W",
         "led": "2835/1200 pcs",
-        "battery": "18000 mAh",
+        "battery": "18000ma (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "550×550×130mm",
         "carton": "67×57×57cm",
@@ -1459,20 +1478,20 @@
       {
         "model": "600W",
         "led": "5730/450 pcs",
-        "battery": "20000 mAh",
+        "battery": "20000ma (catalogue notation; unit to confirm)",
         "panel": "6V/30W",
         "size": "610×610×95mm",
         "carton": "62×18.5×63cm",
         "carton_qty": "1pcs",
         "notes": "—",
         "source_page": "PDF p.12",
-        "image": "/assets/white-products/product-37.jpg"
+        "image": "/assets/catalog-corrections/audit-p12-diamond-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-37.jpg",
     "source_page": "PDF p.12",
     "gallery": [
-      "/assets/white-products/product-37.jpg"
+      "/assets/catalog-corrections/audit-p12-diamond-0.jpg"
     ]
   },
   {
@@ -1483,20 +1502,20 @@
       {
         "model": "500W",
         "led": "2835/1168 pcs",
-        "battery": "18000 mAh",
+        "battery": "18000ma (catalogue notation; unit to confirm)",
         "panel": "6V/20W",
         "size": "550×550×130mm",
         "carton": "67×57×57cm",
         "carton_qty": "5pcs",
         "notes": "—",
         "source_page": "PDF p.12",
-        "image": "/assets/white-products/product-38.jpg"
+        "image": "/assets/catalog-corrections/audit-p12-round-cup-0.jpg"
       }
     ],
     "image": "/assets/white-products/product-38.jpg",
     "source_page": "PDF p.12",
     "gallery": [
-      "/assets/white-products/product-38.jpg"
+      "/assets/catalog-corrections/audit-p12-round-cup-0.jpg"
     ]
   },
   {
@@ -1505,34 +1524,61 @@
     "category": "Post, Wall & Stake Lights",
     "variants": [
       {
-        "model": "Roof-cap · 50W",
+        "model": "Roof-cap · Black · 50W",
         "led": "2835 / 18 warm + 18 white LEDs",
-        "battery": "18650 / 1800 mAh",
+        "battery": "18650/1800ma (catalogue notation; unit to confirm)",
         "panel": "0.6W / 5.5V (4 cells)",
         "size": "26×26×34cm",
         "carton": "83×28.5×71.5cm",
         "carton_qty": "6pcs",
         "notes": "Remote control; duplicated tables in source consolidated",
         "source_page": "PDF p.13",
-        "image": "/assets/white-products/product-39.jpg"
+        "image": "/assets/catalog-corrections/hybrid-post-0.jpg"
       },
       {
-        "model": "Flat-top · 50W",
+        "model": "Flat-top · Black · 50W",
         "led": "2835 / 18 warm + 18 white LEDs",
-        "battery": "18650 / 1600 mAh",
+        "battery": "18650/1600ma (catalogue notation; unit to confirm)",
         "panel": "1.2W/5.5V",
         "size": "26.5×26.5×25.5cm",
         "carton": "56×56×54cm",
         "carton_qty": "8pcs",
         "notes": "Remote control; duplicated tables in source consolidated",
         "source_page": "PDF p.13",
-        "image": "/assets/white-products/product-39.jpg"
+        "image": "/assets/catalog-corrections/hybrid-post-1.jpg"
+      },
+      {
+        "model": "Roof-cap · Gold · 50W",
+        "led": "2835 / 18 warm + 18 white LEDs",
+        "battery": "18650/1800ma (catalogue notation; unit to confirm)",
+        "panel": "0.6W / 5.5V (4 cells)",
+        "size": "26×26×34cm",
+        "carton": "83×28.5×71.5cm",
+        "carton_qty": "6pcs",
+        "notes": "Remote control; duplicated tables in source consolidated",
+        "source_page": "PDF p.13",
+        "image": "/assets/catalog-corrections/hybrid-post-2.jpg"
+      },
+      {
+        "model": "Flat-top · Gold · 50W",
+        "led": "2835 / 18 warm + 18 white LEDs",
+        "battery": "18650/1600ma (catalogue notation; unit to confirm)",
+        "panel": "1.2W/5.5V",
+        "size": "26.5×26.5×25.5cm",
+        "carton": "56×56×54cm",
+        "carton_qty": "8pcs",
+        "notes": "Remote control; duplicated tables in source consolidated",
+        "source_page": "PDF p.13",
+        "image": "/assets/catalog-corrections/hybrid-post-3.jpg"
       }
     ],
     "image": "/assets/white-products/product-39.jpg",
     "source_page": "PDF p.13",
     "gallery": [
-      "/assets/white-products/product-39.jpg"
+      "/assets/catalog-corrections/hybrid-post-0.jpg",
+      "/assets/catalog-corrections/hybrid-post-1.jpg",
+      "/assets/catalog-corrections/hybrid-post-2.jpg",
+      "/assets/catalog-corrections/hybrid-post-3.jpg"
     ]
   },
   {
@@ -1543,44 +1589,46 @@
       {
         "model": "10cm",
         "led": "Four-color modes (white / warm / neutral / red)",
-        "battery": "3.7V / 1800 mAh",
+        "battery": "3.7v/1800ma (catalogue notation; unit to confirm)",
         "panel": "6V/1W",
         "size": "10×10×14.2cm",
         "carton": "Not listed in catalogue",
         "carton_qty": "Not listed in catalogue",
         "notes": "—",
         "source_page": "PDF p.13",
-        "image": "/assets/white-products/product-40.jpg"
+        "image": "/assets/catalog-corrections/p13-square-0.jpg"
       },
       {
         "model": "15cm",
         "led": "Four-color modes (white / warm / neutral / red)",
-        "battery": "3.7V / 2200 mAh",
+        "battery": "3.7v/2200ma (catalogue notation; unit to confirm)",
         "panel": "6V/2W",
         "size": "15×15×19cm",
         "carton": "Not listed in catalogue",
         "carton_qty": "Not listed in catalogue",
         "notes": "—",
         "source_page": "PDF p.13",
-        "image": "/assets/white-products/product-40.jpg"
+        "image": "/assets/catalog-corrections/p13-square-1.jpg"
       },
       {
         "model": "20cm",
         "led": "Four-color modes (white / warm / neutral / red)",
-        "battery": "3.7V / 4400 mAh",
+        "battery": "3.7v/4400ma (catalogue notation; unit to confirm)",
         "panel": "6V/4W",
         "size": "20×20×25.5cm",
         "carton": "Not listed in catalogue",
         "carton_qty": "Not listed in catalogue",
         "notes": "—",
         "source_page": "PDF p.13",
-        "image": "/assets/white-products/product-40.jpg"
+        "image": "/assets/catalog-corrections/p13-square-2.jpg"
       }
     ],
     "image": "/assets/white-products/product-40.jpg",
     "source_page": "PDF p.13",
     "gallery": [
-      "/assets/white-products/product-40.jpg"
+      "/assets/catalog-corrections/p13-square-0.jpg",
+      "/assets/catalog-corrections/p13-square-1.jpg",
+      "/assets/catalog-corrections/p13-square-2.jpg"
     ]
   },
   {
@@ -1663,20 +1711,20 @@
       {
         "model": "—",
         "led": "64 LEDs (RGB / white / warm light)",
-        "battery": "5000 mAh",
+        "battery": "5000ma (catalogue notation; unit to confirm)",
         "panel": "6V/5W",
         "size": "26×26×28.5cm",
         "carton": "55.5×27.5×60cm",
         "carton_qty": "6pcs",
         "notes": "Specifications shown are shared by the column-head, wall, and ground-mounted versions in the catalogue.",
         "source_page": "PDF p.14",
-        "image": "/assets/white-products/product-46.jpg"
+        "image": "/assets/catalog-corrections/rgb-solar-post-light.jpg"
       }
     ],
     "image": "/assets/white-products/product-46.jpg",
     "source_page": "PDF p.14",
     "gallery": [
-      "/assets/white-products/product-46.jpg"
+      "/assets/catalog-corrections/rgb-solar-post-light.jpg"
     ]
   },
   {
@@ -1687,20 +1735,20 @@
       {
         "model": "—",
         "led": "64 LEDs (RGB / white / warm light)",
-        "battery": "5000 mAh",
+        "battery": "5000ma (catalogue notation; unit to confirm)",
         "panel": "6V/5W",
         "size": "26×26×28.5cm",
         "carton": "55.5×27.5×60cm",
         "carton_qty": "6pcs",
         "notes": "Specifications shown are shared by the column-head, wall, and ground-mounted versions in the catalogue.",
         "source_page": "PDF p.14",
-        "image": "/assets/white-products/product-45.jpg"
+        "image": "/assets/catalog-corrections/rgb-solar-wall-light.jpg"
       }
     ],
     "image": "/assets/white-products/product-45.jpg",
     "source_page": "PDF p.14",
     "gallery": [
-      "/assets/white-products/product-45.jpg"
+      "/assets/catalog-corrections/rgb-solar-wall-light.jpg"
     ]
   },
   {
@@ -1711,20 +1759,20 @@
       {
         "model": "—",
         "led": "64 LEDs (RGB / white / warm light)",
-        "battery": "5000 mAh",
+        "battery": "5000ma (catalogue notation; unit to confirm)",
         "panel": "6V/5W",
         "size": "26×26×28.5cm",
         "carton": "55.5×27.5×60cm",
         "carton_qty": "6pcs",
         "notes": "Specifications shown are shared by the column-head, wall, and ground-mounted versions in the catalogue.",
         "source_page": "PDF p.14",
-        "image": "/assets/white-products/product-46.jpg"
+        "image": "/assets/catalog-corrections/rgb-solar-stake-light.jpg"
       }
     ],
     "image": "/assets/white-products/product-46.jpg",
     "source_page": "PDF p.14",
     "gallery": [
-      "/assets/white-products/product-46.jpg"
+      "/assets/catalog-corrections/rgb-solar-stake-light.jpg"
     ]
   },
   {
