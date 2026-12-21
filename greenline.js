@@ -286,3 +286,19 @@ if (catalogGrid && categoryList) {
     catalogCount.textContent = "The product catalogue is temporarily unavailable.";
   });
 }
+
+
+const siteViews = document.querySelector("#siteViews");
+if (siteViews) {
+  const counterUrl = "https://countapi.mileshilliard.com/api/v1/hit/greenline_glsolar_net_7c9e25a6";
+  fetch(counterUrl, { cache: "no-store", signal: AbortSignal.timeout(8000), referrerPolicy: "no-referrer" })
+    .then((response) => {
+      if (!response.ok) throw new Error("Counter unavailable");
+      return response.json();
+    })
+    .then((data) => {
+      const count = Number(data.value);
+      if (Number.isSafeInteger(count) && count >= 0) siteViews.textContent = count.toLocaleString("en-US");
+    })
+    .catch(() => { siteViews.textContent = "—"; });
+}
