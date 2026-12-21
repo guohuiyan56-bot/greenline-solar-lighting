@@ -492,6 +492,3 @@ html body .catalog-banner .hero-layout .banner-copy div.hero-catalog-note{displa
 .testimonial-group blockquote footer{padding-top:10px;border-top:1px solid #e6eee8;color:#64766a;font-size:11px}
 .testimonial-privacy-note{margin:12px 0 0;color:#64766a;font-size:11px}
 @media(max-width:760px){.testimonials{padding:30px 0 24px}.testimonials-heading{display:block;margin-bottom:14px}.testimonials-heading h2{font-size:26px}.testimonials-heading>p{margin-top:5px;font-size:13px}.testimonial-group{gap:10px;padding-right:10px}.testimonial-group blockquote{flex-basis:min(78vw,310px);min-height:105px;padding:14px}.testimonial-group blockquote>p{font-size:15px}}
-
-
-.site-views{display:inline-flex;align-items:center;gap:.45rem;font-size:12px;color:#52685a}.site-views strong{color:#174c32;font-variant-numeric:tabular-nums}
