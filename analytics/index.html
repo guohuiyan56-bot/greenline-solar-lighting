@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>GREENLINE · 网站统计</title>
-<link rel="stylesheet" href="./dashboard.css">
-<script src="./dashboard.js?v=2" defer></script>
+<link rel="stylesheet" href="./dashboard.css?v=3">
+<script src="./dashboard.js?v=3" defer></script>
 </head>
 <body>
 <aside class="sidebar">
@@ -21,17 +21,17 @@
   <div class="actions"><button id="export" disabled>导出 CSV</button><button class="primary" id="refresh">刷新数据</button></div></header>
   <div class="status" role="status"><i id="indicator"></i><span id="status">正在读取云端记录…</span></div>
   <section class="metrics" aria-label="统计概览">
-    <article class="metric featured"><div class="metriclabel">累计浏览量 <span class="icon">↗</span></div><strong id="total">—</strong><small>实时计数，自动刷新</small></article>
-    <article class="metric"><div class="metriclabel">今日记录增量 <span class="icon">◷</span></div><strong id="today">—</strong><small>含最近采样后的实时变化</small></article>
-    <article class="metric"><div class="metriclabel">记录天数 <span class="icon">▤</span></div><strong id="count">—</strong><small>有云端采样的日期数</small></article>
+    <article class="metric featured"><div class="metriclabel">累计浏览量 </div><strong id="total">—</strong><div class="metricbottom"><small>实时计数，自动刷新</small><button class="metriclink" data-jump="trend">查看曲线 ↓</button></div></article>
+    <article class="metric"><div class="metriclabel">今日记录增量 </div><strong id="today">—</strong><div class="metricbottom"><small>含最近采样后的实时变化</small><button class="metriclink" data-jump="trend" data-period="7">查看曲线 ↓</button></div></article>
+    <article class="metric"><div class="metriclabel">记录天数 </div><strong id="count">—</strong><div class="metricbottom"><small>有云端采样的日期数</small><button class="metriclink" data-jump="details">查看明细 ↓</button></div></article>
   </section>
-  <section class="panel">
+  <section class="panel" id="trend">
     <div class="paneltop"><div><h2>浏览量趋势</h2><p>每日记录到的浏览增量</p></div>
     <div class="ranges" aria-label="时间范围"><button data-range="7" aria-pressed="true">7 天</button><button data-range="30" aria-pressed="false">30 天</button><button data-range="0" aria-pressed="false">全部</button></div></div>
     <div id="chart" class="chart"><span>正在加载…</span></div>
     <div class="legend"><i></i>记录增量 <span>时间均为北京时间（UTC+8）</span></div>
   </section>
-  <section class="panel"><div class="paneltop"><div><h2>每日明细</h2><p>按日期从新到旧排列</p></div></div>
+  <section class="panel" id="details"><div class="paneltop"><div><h2>每日明细</h2><p>按日期从新到旧排列</p></div></div>
     <div class="tablewrap"><table><thead><tr><th>日期</th><th>当日记录增量</th><th>最后采样累计</th></tr></thead><tbody id="rows"></tbody></table></div>
   </section>
   <p class="note">每小时计划采样一次，实际时间可能延迟。首次采样前的每日数据无法还原，跨日增量归入采样当天。浏览量可能包含重复访问，无法识别独立访客。</p>

@@ -130,3 +130,10 @@ $("export").addEventListener("click", () => {
 load();
 setInterval(load, 30000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+
+document.querySelectorAll("[data-jump]").forEach(button => {
+  button.addEventListener("click", () => {
+    if (button.dataset.period) document.querySelector('[data-range="' + button.dataset.period + '"]').click();
+    document.getElementById(button.dataset.jump).scrollIntoView({behavior:"smooth", block:"start"});
+  });
+});
