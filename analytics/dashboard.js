@@ -3,7 +3,8 @@ const source = "https://raw.githubusercontent.com/guohuiyan56-bot/greenline-sola
 const $ = id => document.getElementById(id);
 const fmt = n => n.toLocaleString("zh-CN");
 const beijingDay = () => new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
-let records = [], daily = [], range = 7;
+const liveSource = "https://countapi.mileshilliard.com/api/v1/get/greenline_glsolar_net_7c9e25a6";
+let records = [], daily = [], range = 7, liveCount = null;
 
 function summarize(items) {
   const groups = new Map();
@@ -56,9 +57,10 @@ function drawChart() {
 function render() {
   daily = summarize(records);
   const last = records.at(-1);
-  $("total").textContent = last ? fmt(last.views) : "—";
+  $("total").textContent = liveCount !== null ? fmt(liveCount) : last ? fmt(last.views) : "—";
   const today = daily.find(d => d.day === beijingDay());
-  $("today").textContent = today ? fmt(today.growth) : "—";
+  const extra = last && liveCount !== null && liveCount >= last.views ? liveCount - last.views : 0;
+  $("today").textContent = today ? fmt(today.growth + extra) : last && liveCount !== null ? fmt(extra) : "—";
   $("count").textContent = fmt(daily.length);
   const body = $("rows");
   body.replaceChildren();
@@ -74,25 +76,41 @@ function render() {
   drawChart();
   $("export").disabled = !daily.length;
 }
+async function getJson(url) {
+  const res = await fetch(url + "?t=" + Date.now(), {cache:"no-store", signal:AbortSignal.timeout(20000)});
+  if (!res.ok) throw Error("HTTP " + res.status);
+  return res.json();
+}
+let loading = false;
 async function load() {
+  if (loading) return;
+  loading = true;
   $("refresh").disabled = true;
-  $("status").textContent = "正在读取云端记录…";
-  try {
-    const res = await fetch(source + "?t=" + Date.now(), {cache:"no-store", signal:AbortSignal.timeout(20000)});
-    if (!res.ok) throw Error("HTTP " + res.status);
-    const data = await res.json();
-    if (!Array.isArray(data) || !data.length || data.some(d => !d || !Number.isSafeInteger(d.views) || d.views < 0 || !Number.isFinite(Date.parse(d.time)))) throw Error("Invalid history");
-    records = data.filter(d => /^\d{4}-\d{2}-\d{2}T/.test(d.time)).sort((a,b) => Date.parse(a.time)-Date.parse(b.time));
-    if (!records.length) throw Error("Empty history");
-    render();
-    const stamp = new Date(Date.parse(records.at(-1).time) + 8*3600000).toISOString().slice(0,16).replace("T"," ");
-    $("status").textContent = "最近云端采样  " + stamp + "（北京时间）";
-    $("indicator").classList.remove("warn");
-  } catch {
-    $("status").textContent = "云端数据读取失败，请点击刷新重试" + (records.length ? "。当前显示上次记录" : "");
-    $("indicator").classList.add("warn");
-    if (!records.length) { $("chart").textContent = "暂无可显示的数据"; }
-  } finally { $("refresh").disabled = false; }
+  $("status").textContent = "正在同步实时浏览量…";
+  const [historyResult, liveResult] = await Promise.allSettled([getJson(source), getJson(liveSource)]);
+  let historyOk = false, liveOk = false;
+  if (historyResult.status === "fulfilled") {
+    const data = historyResult.value;
+    if (Array.isArray(data) && data.length && data.every(d => d && Number.isSafeInteger(d.views) && d.views >= 0 && Number.isFinite(Date.parse(d.time)))) {
+      records = data.filter(d => /^\d{4}-\d{2}-\d{2}T/.test(d.time)).sort((a,b) => Date.parse(a.time)-Date.parse(b.time));
+      historyOk = records.length > 0;
+    }
+  }
+  if (liveResult.status === "fulfilled") {
+    const n = Number(liveResult.value.value);
+    if (liveResult.value.value != null && Number.isSafeInteger(n) && n >= 0) {
+      liveCount = n;
+      liveOk = true;
+    }
+  }
+  if (records.length) render();
+  else if (liveCount !== null) $("total").textContent = fmt(liveCount);
+  if (!records.length) $("chart").textContent = "暂无云端历史记录";
+  const stamp = records.length ? new Date(Date.parse(records.at(-1).time) + 8*3600000).toISOString().slice(0,16).replace("T"," ") : "暂无";
+  $("status").textContent = (liveOk ? "实时浏览量已同步" : "实时同步失败，显示上次记录") + " · 最近历史采样 " + stamp + "（北京时间）";
+  $("indicator").classList.toggle("warn", !liveOk || !historyOk);
+  $("refresh").disabled = false;
+  loading = false;
 }
 document.querySelectorAll("[data-range]").forEach(button => {
   button.addEventListener("click", () => {
@@ -110,4 +128,5 @@ $("export").addEventListener("click", () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 load();
-setInterval(load, 300000);
+setInterval(load, 30000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });

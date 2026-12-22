@@ -21,8 +21,8 @@
   <div class="actions"><button id="export" disabled>导出 CSV</button><button class="primary" id="refresh">刷新数据</button></div></header>
   <div class="status" role="status"><i id="indicator"></i><span id="status">正在读取云端记录…</span></div>
   <section class="metrics" aria-label="统计概览">
-    <article class="metric featured"><div class="metriclabel">累计浏览量 <span class="icon">↗</span></div><strong id="total">—</strong><small>最新云端采样值</small></article>
-    <article class="metric"><div class="metriclabel">今日记录增量 <span class="icon">◷</span></div><strong id="today">—</strong><small>按采样时间归入当天</small></article>
+    <article class="metric featured"><div class="metriclabel">累计浏览量 <span class="icon">↗</span></div><strong id="total">—</strong><small>实时计数，自动刷新</small></article>
+    <article class="metric"><div class="metriclabel">今日记录增量 <span class="icon">◷</span></div><strong id="today">—</strong><small>含最近采样后的实时变化</small></article>
     <article class="metric"><div class="metriclabel">记录天数 <span class="icon">▤</span></div><strong id="count">—</strong><small>有云端采样的日期数</small></article>
   </section>
   <section class="panel">
